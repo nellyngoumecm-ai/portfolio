@@ -1,0 +1,1425 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Portfolio Nelly Ngoumé · maquette</title><meta name="claude:search" content="Maquette web d’un portfolio de communication sur fond vert sauge et prune. On fait défiler une couverture, une ouverture où des compétences apparaissent au scroll, un portant de vêtements qui sert de menu de huit projets, chacun avec une fiche produit façon comp card, puis un sac à ouvrir qui révèle logiciels, langues, compétences et parcours. Les rectangles en pointillés marquent les emplacements d’images à venir."><meta name="viewport" content="width=device-width,initial-scale=1"><style>@font-face{font-family:'Bricolage Grotesque';src:url(bricolage-grotesque-latin-standard-normal.woff2);font-weight:200 800}
+@font-face{font-family:'Space Mono';src:url(space-mono-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:'Space Mono';src:url(space-mono-latin-700-normal.woff2);font-weight:700}@font-face{font-family:'Caveat';src:url(caveat-latin-700-normal.woff2);font-weight:700;font-display:swap}</style>
+
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.flat .carnet-pages{grid-template-columns:repeat(2,minmax(0,1fr))!important}.flat .carnet-pages>div{box-shadow:none}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}@media (min-width:900px) and (min-height:600px){html{scroll-snap-type:y proximity}.cover-wrap,.tkw-top,#sac,#caisse{scroll-snap-align:start}#portant{min-height:calc(100vh - 100px);box-sizing:border-box;justify-content:center;padding-top:40px!important;padding-bottom:40px!important}#sac{min-height:100vh;box-sizing:border-box;justify-content:center;padding-top:40px!important;padding-bottom:40px!important}body.closed #sac .sac-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;align-items:center!important;gap:64px!important}body.closed #sac #bagbtn{max-width:640px;width:100%;justify-self:center}body.closed #sac .sac-grid>*:last-child h3{font-size:clamp(34px,3.6vw,56px)!important}#caisse{min-height:calc(100vh - 58px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding-top:32px!important}#caisse .ticket{font-size:13.5px!important;line-height:1.55!important;padding:24px 24px 30px!important}}.box-hot polygon{fill:rgba(242,238,230,0);stroke:none;transition:fill .25s;cursor:pointer}.box-hot:hover polygon,.box-hot:focus-visible polygon,.box-hot.lit polygon{fill:rgba(242,238,230,.28);stroke:#4A2040;stroke-width:3}.box-hot:focus{outline:none}.reel-item:hover strong,.reel-item:focus-visible strong,.reel-item.lit strong{text-decoration:underline;text-underline-offset:4px}@media (max-width:900px){.reels{grid-template-columns:1fr!important}.boxstack{max-width:240px;margin:0 auto;order:-1}.vfiche .fiche-grid{grid-template-columns:1fr!important}.vfiche .fiche-hero{grid-column:1!important;grid-row:2!important;height:auto!important;min-height:0!important}.vfiche .fiche-hero video{width:100%!important;height:auto!important}.vfiche .fiche-card{grid-column:1!important;position:static!important;min-height:0!important;padding:28px!important}}@media (max-width:900px){.caisse-grid{grid-template-columns:1fr!important;position:relative}.caisse-grid .ticket{width:72%!important;font-size:11px!important;line-height:1.5!important;padding:18px 14px 24px!important}.caisse-me{position:absolute!important;right:-14px;bottom:-96px;width:44%!important;margin:0!important}}#objmodal{position:fixed;inset:0;z-index:100;padding-top:48px;box-sizing:border-box;font-family:Inter,sans-serif;color:#2B1226;background:rgba(43,18,38,.6);display:flex;align-items:center;justify-content:center;cursor:zoom-out;animation:mfade .25s ease}#objmodal .obj{animation:none!important;cursor:zoom-out}#objmodal>div{animation:mpop .35s cubic-bezier(.2,.9,.3,1.2)}#objmodal .obj>h3{top:-40px!important;color:#F2EEE6!important;font-size:16px!important;position:absolute!important;width:auto!important;height:auto!important;clip:auto!important}@keyframes mfade{from{opacity:0}}@keyframes mpop{from{transform:scale(.7);opacity:0}}.flat>.obj{cursor:zoom-in!important}.spill>.phone,.spill>.carnet{margin-top:34px}@font-face{font-family:'Caveat';src:url(caveat-latin-700-normal.woff2);font-weight:700;font-display:swap}.obj.passport{max-width:420px!important}body:not(.closed) .sac-grid{grid-template-columns:minmax(0,1fr)!important}.flat{position:relative;display:block!important;width:1440px;height:880px;margin:0 auto}.flat>*{position:absolute!important;margin:0!important;max-width:none!important;transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .3s}.flat>.obj{cursor:pointer;animation-name:spill!important;animation-duration:.75s!important;animation-timing-function:cubic-bezier(.2,.9,.3,1.15)!important;animation-fill-mode:backwards!important}.flat .flat-bag,.flat .flat-front{width:620px!important;left:0;top:330px;animation:bagin .5s cubic-bezier(.3,1.4,.5,1) backwards}.flat .flat-bag{z-index:0}.flat .flat-front{display:block!important;z-index:8;pointer-events:none}.flat .phone{width:250px!important;left:205px;top:60px;--r:-22deg!important;--fx:-35px;--fy:210px;z-index:3;animation-delay:.25s!important}.flat .carnet{width:640px!important;left:520px;top:0px;--r:-7deg!important;--fx:-520px;--fy:370px;z-index:2;animation-delay:.4s!important}.flat .passport{width:430px!important;left:450px;top:400px;--r:17deg!important;--fx:-345px;--fy:100px;z-index:4;animation-delay:.55s!important}.flat .badge{width:330px!important;left:1070px;top:70px;--r:11deg!important;--fx:-945px;--fy:140px;z-index:5;animation-delay:.7s!important}.flat .obj>h3{font-size:22px!important;top:-40px}.flat .passport>h3{align-self:flex-end;margin-right:6px!important}.flat .badge>h3{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.flat>.obj:hover{transform:rotate(var(--r)) translateY(-6px)}@keyframes spill{from{transform:translate(var(--fx),var(--fy)) rotate(0deg) scale(.25);opacity:0}60%{opacity:1}to{transform:rotate(var(--r))}}@keyframes bagin{from{transform:translateY(-120px) rotate(-8deg);opacity:0}to{transform:none;opacity:1}}@keyframes rackdrop{0%{transform:none}25%{transform:translateY(-14px) rotate(-4deg)}100%{transform:translateY(110vh) rotate(28deg);opacity:0}}.rack-bag.falling{animation:rackdrop .8s cubic-bezier(.5,0,.9,.6) forwards}.rack-bag:hover img{transform:rotate(-3deg)}.rack-bag img{transition:transform .4s;transform-origin:50% 0}@media (max-width:640px){.spill>.phone{max-width:270px!important;justify-self:center;margin:0 auto}}@media (max-width:640px){.badge>h3{position:static!important;margin-bottom:14px!important}}@media (max-width:640px){.carnet-pages{grid-template-columns:1fr!important}.carnet-pages>div{border-right:none!important;box-shadow:none!important}}#portant,#sac,#caisse{scroll-margin-top:0}
+body{margin:0}
+a{color:#4A2040}a:hover{color:#2E1328}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tk{display:inline-flex;gap:36px;white-space:nowrap;animation:tk 40s linear infinite}
+.tkw:hover .tk{animation-play-state:paused}
+.rv{color:#4A2040}
+@keyframes rv{from{opacity:.12;filter:blur(10px)}to{opacity:1;filter:blur(0)}}
+.obj{transform:rotate(var(--r));animation:drop .6s cubic-bezier(.3,1.4,.5,1) .2s both}.obj:nth-of-type(2){animation-delay:.35s}.obj:nth-of-type(3){animation-delay:.5s}.obj:nth-of-type(4){animation-delay:.65s}
+.obj:nth-child(2){animation-delay:.35s}.obj:nth-child(3){animation-delay:.5s}.obj:nth-child(4){animation-delay:.65s}
+@keyframes drop{from{opacity:0;transform:translateY(-60px) rotate(calc(var(--r) * 4))}to{opacity:1;transform:rotate(var(--r))}}
+.fiche dl>div:first-child{border-top:none}
+.fiche{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.29 0 0 0 0 0.13 0 0 0 0 0.25 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes zoomin{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:none}}
+.zoomin{animation:zoomin .6s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 0}
+.zoomin article{animation:zoomin .6s cubic-bezier(.2,.8,.2,1) both}
+.zoomin article:nth-child(2){animation-delay:.08s}.zoomin article:nth-child(3){animation-delay:.16s}
+@supports (animation-timeline: view()){
+.ov{view-timeline-name:--ov}
+.rv{animation:rv linear both;animation-timeline:--ov}
+.rv1{animation-range:contain 0% contain 14%}.rv2{animation-range:contain 10% contain 24%}.rv3{animation-range:contain 20% contain 34%}
+.rv4{animation-range:contain 30% contain 44%}.rv5{animation-range:contain 40% contain 54%}.rv6{animation-range:contain 50% contain 64%}
+}
+@keyframes sway{0%,100%{transform:rotate(0)}30%{transform:rotate(3deg)}70%{transform:rotate(-2deg)}}
+.hang:hover .gimg{transform:translateY(10px) scale(1.06)}.hang[aria-pressed="true"] .gimg{transform:scale(1.05)}.hang[aria-pressed="true"]:hover .gimg{transform:translateY(8px) scale(1.08)}.hang[aria-pressed="true"] .gimg img{filter:drop-shadow(0 10px 0 #7FCDC8)}@keyframes gdrop{from{transform:translateY(-42px);opacity:0;filter:blur(6px)}to{transform:none;opacity:1;filter:none}}.gin .gsw{animation:gdrop .62s cubic-bezier(.2,.9,.3,1) backwards}.gin .hang:nth-child(2) .gsw{animation-delay:.09s}.gin .hang:nth-child(3) .gsw{animation-delay:.18s}
+button:focus-visible,a:focus-visible{outline:3px solid #7FCDC8;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){.ticket{transform:none!important}.hang{transition:none!important}.hang:hover,.hang:focus-visible{animation:none}.tk{animation:none}.rv{animation:none!important;opacity:1!important;filter:none!important}.obj{animation:none!important}.zoomin,.zoomin article{animation:none!important}}
+@media (max-width: 760px){
+.cover{min-height:0!important}.cover-name{left:10px!important;top:0.015em!important;font-size:15.5vw!important}.cover-txt{left:16px!important;right:16px;top:auto!important;bottom:118px;max-width:none!important;color:#F2EEE6!important;text-shadow:0 1px 12px rgba(0,0,0,.55)}.cover-txt p:first-child{font-size:20px!important}.cover-skip{right:16px!important;bottom:70px!important;color:#F2EEE6!important;text-shadow:0 1px 8px rgba(0,0,0,.6)}.cover-bar{left:12px!important;right:12px;transform:none!important;bottom:16px!important;flex-wrap:nowrap;justify-content:space-between}.cover-bar>span:first-child{display:none}.cover-bar a{padding:10px 4px!important;font-size:13px!important}.cover-bar>span[aria-hidden]{opacity:.4}
+.cv-ring img{width:52px!important}.cv-words{width:92vw!important}.cv-words p{font-size:5.8vw!important}
+.ov{height:1400px!important}
+.ov-stick{height:680px!important;grid-template-columns:1fr!important;grid-template-rows:auto 1fr auto;padding:16px 20px!important;gap:12px!important;align-items:stretch!important}
+.ov-media{width:auto!important;height:100%;max-height:420px;margin:0 auto;justify-self:center}
+.ov-words{height:auto!important;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;font-size:20px!important;text-align:center}
+.ov-words .rv{position:static!important;width:auto!important;text-align:center!important}
+.ov-words br{display:none}
+.caisse-grid{grid-template-columns:1fr!important;gap:36px!important}
+.ticket{transform:none!important}
+.fiche-grid{grid-template-columns:1fr!important;padding:16px 16px 48px!important;gap:20px!important}
+.fiche-hero,.fiche-card,.fiche-more{grid-column:1!important;grid-row:auto!important;position:static!important}
+.fiche-card{padding:32px 22px 24px!important;min-height:0!important}
+.fiche-hero img,.fiche-hero>div{height:auto!important;aspect-ratio:4/5;min-height:0!important}
+.fiche-grid{padding:12px!important;gap:12px!important}
+.fiche li,.fiche dl>div{grid-template-columns:1fr!important}
+.fiche dd{text-align:left!important}
+.fiche dl>div{grid-template-columns:1fr!important;gap:2px!important}
+.vis{grid-template-columns:1fr!important}
+.vis>div{grid-column:auto!important}
+#sac{padding:56px 20px 40px!important}
+.sac-grid{grid-template-columns:1fr!important}
+.spill{grid-template-columns:1fr!important}
+.spill>*{grid-column:auto!important;max-width:none!important}
+.obj[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+.obj{--r:0deg!important}
+.obj>div{border-right:none!important}
+.obj ol li{grid-template-columns:1fr!important;gap:2px!important}
+.topnav a:not(:last-child){display:none}
+#portant{padding:56px 20px 32px!important}
+.rack{grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.2fr)!important;gap:4px!important}
+.rack-me{grid-column:auto;max-width:none;margin:0}.rack .hang{padding:0 2%!important}.rack-me .hand-cta{font-size:10px!important}
+.rack .hang strong{font-size:14px!important}.rack .gimg{margin-top:-12px!important}.rack .gtag{top:14px!important;width:34px!important;height:18px!important;font-size:9px!important}.rack .hang span span{font-size:9px!important}
+.strip{grid-auto-columns:82%!important}
+}
+@keyframes cvspin{to{transform:rotate(360deg)}}.cv-spin{animation:cvspin 32s linear infinite}@media (prefers-reduced-motion:reduce){.cv-spin{animation:none}}</style>
+</head><body class="closed">
+<div style="min-height: 100vh; background: #9CAF88; color: #4A2040; font-family: Inter, sans-serif; overflow-x: clip">
+
+
+<div id="ouverture" class="cover-wrap" style="position: relative; height: 620vh">
+<section class="cover" aria-label="Couverture" style="position: sticky; top: 0; height: 100vh; min-height: 640px; overflow: hidden">
+<img class="cover-photo" src="img/frames3/000.jpg" alt="Nelly Ngoumé, vue du dessus, qui finit face caméra par un clin d'œil (vidéo générée par IA)" style="position: absolute; z-index: 2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; display: block">
+<div class="cover-veil" aria-hidden="true" style="position: absolute; inset: 0; z-index: 2; background: #F2EEE6; opacity: 0; pointer-events: none"></div>
+<div class="cv-ring" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 0; height: 0; z-index: 3; opacity: 0; pointer-events: none"><div class="cv-spin" style="position: absolute; left: 0; top: 0; width: 0; height: 0"><div style="position: absolute; left: 0; top: 0; transform: rotate(0deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-14deg)"><img src="img/lbc-cover.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div><div style="position: absolute; left: 0; top: 0; transform: rotate(40deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-31deg)"><img src="img/nathan-cover.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div><div style="position: absolute; left: 0; top: 0; transform: rotate(80deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-86deg)"><img src="img/pharma-cover.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div><div style="position: absolute; left: 0; top: 0; transform: rotate(120deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-104deg)"><img src="img/atol-cover.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div><div style="position: absolute; left: 0; top: 0; transform: rotate(160deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-170deg)"><img src="img/spotify-kv.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div><div style="position: absolute; left: 0; top: 0; transform: rotate(200deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-193deg)"><img src="img/mnt-cover.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div><div style="position: absolute; left: 0; top: 0; transform: rotate(240deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-257deg)"><img src="img/kaaris-cover.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div><div style="position: absolute; left: 0; top: 0; transform: rotate(280deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-268deg)"><img src="img/cf-cover.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div><div style="position: absolute; left: 0; top: 0; transform: rotate(320deg) translateY(calc(-1 * min(41vh, 44vw))) rotate(-325deg)"><img src="img/yard-p1.jpg" alt="" style="display: block; width: clamp(70px, 9vmin, 130px); aspect-ratio: 1; object-fit: cover; transform: translate(-50%,-50%)"></div></div></div>
+<div class="cv-words" style="position: absolute; z-index: 4; left: 50%; top: 50%; transform: translate(-50%,-50%); width: min(92vw, 1200px); text-align: center; pointer-events: none"><p class="cv-w" style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(24px, 3.4vw, 56px); line-height: 1.02; letter-spacing: -0.06em; color: #4A2040; opacity: 0">Social media management</p><p class="cv-w" style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(24px, 3.4vw, 56px); line-height: 1.02; letter-spacing: -0.06em; color: #4A2040; opacity: 0">Création de contenu</p><p class="cv-w" style="margin: 0 0 0.45em; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(24px, 3.4vw, 56px); line-height: 1.02; letter-spacing: -0.06em; color: #4A2040; opacity: 0">Stratégie créative</p><p class="cv-w" style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(24px, 3.4vw, 56px); line-height: 1.02; letter-spacing: -0.06em; color: #4A2040; opacity: 0">Community management</p><p class="cv-w" style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(24px, 3.4vw, 56px); line-height: 1.02; letter-spacing: -0.06em; color: #4A2040; opacity: 0">Planning stratégique</p><p class="cv-w" style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(24px, 3.4vw, 56px); line-height: 1.02; letter-spacing: -0.06em; color: #4A2040; opacity: 0">Influence</p></div>
+<h1 class="cover-name cin1" style="position: absolute; z-index: 3; left: 18px; top: 0.015em; margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(64px, 11.5vw, 210px); line-height: 0.82; letter-spacing: -0.055em; white-space: nowrap">Nelly Ngoumé</h1>
+<div class="cover-txt cin2" style="position: absolute; z-index: 4; left: 40px; top: 50%; max-width: 320px; display: flex; flex-direction: column; gap: 12px; color: #2B1226">
+<p style="margin: 0; font-family: Inter, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -0.04em">Brand content · Stratégie créative · Entertainment</p>
+<p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 12px; line-height: 1.6; text-transform: uppercase">Mastère Marketing de l'Entertainment<br>&amp; des Industries Créatives · ESP Paris</p>
+</div>
+<a class="cover-skip cin3" href="#portant" style="position: absolute; z-index: 4; right: 36px; bottom: 32px; font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase; text-decoration: underline; text-underline-offset: 3px; color: #4A2040; padding: 10px 0">Passer l'intro</a>
+<nav class="cover-bar cin3" aria-label="Sommaire" style="position: absolute; z-index: 4; left: 50%; bottom: 24px; transform: translateX(-50%); display: flex; align-items: center; background: #F2EEE6; padding: 4px">
+<a href="#portant" style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: -0.02em; color: #2B1226; text-decoration: none; padding: 10px 12px; white-space: nowrap">Portant</a><span aria-hidden="true">/</span>
+<a href="#sac" style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: -0.02em; color: #2B1226; text-decoration: none; padding: 10px 12px; white-space: nowrap">Mon sac</a><span aria-hidden="true">/</span>
+<a href="#caisse" style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: -0.02em; color: #2B1226; text-decoration: none; padding: 10px 12px; white-space: nowrap">Caisse</a>
+</nav>
+</section>
+</div>
+
+
+
+<div class="tkw tkw-top" style=" background: #4A2040; color: #F2EEE6; overflow: hidden; padding: 14px 0; font-family: 'Space Mono', monospace; font-size: 15px; text-transform: uppercase">
+<p style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0">En recherche d'alternance, disponible dès janvier 2027, 4 jours en entreprise et 1 jour à l'école. Brand content, stratégie créative, entertainment.</p>
+<div class="tk" aria-hidden="true">
+<span>En recherche d'alternance</span><span style="color: #7FCDC8">★</span><span>Disponible dès janvier 2027</span><span style="color: #7FCDC8">★</span><span>4 j entreprise / 1 j école</span><span style="color: #7FCDC8">★</span><span>Brand content · Stratégie créative · Entertainment</span><span style="color: #7FCDC8">★</span>
+<span>En recherche d'alternance</span><span style="color: #7FCDC8">★</span><span>Disponible dès janvier 2027</span><span style="color: #7FCDC8">★</span><span>4 j entreprise / 1 j école</span><span style="color: #7FCDC8">★</span><span>Brand content · Stratégie créative · Entertainment</span><span style="color: #7FCDC8">★</span>
+</div>
+</div>
+
+<section id="portant" aria-label="Le portant" style="max-width: 1360px; margin: 0 auto; padding: 72px 40px 40px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase">Le portant</p>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 72px); line-height: 1">Choisissez un rayon</h2>
+</div>
+<button id="listbtn" aria-pressed="false" style="font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; padding: 12px 18px; border-radius: 999px; border: 2px solid #4A2040; background: transparent; color: #4A2040; cursor: pointer">Voir en liste</button>
+</div>
+
+<div id="rack">
+<div style="position: relative">
+<div class="rail" aria-hidden="true" style="position: relative; z-index: 2; height: 9px; border-radius: 5px; background: linear-gradient(180deg, #F4F4F4 0%, #D9D9D9 22%, #A8A8A8 55%, #6E6E6E 100%); box-shadow: 0 4px 3px rgba(43,18,38,.15)"></div>
+<div class="rack" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.1fr); gap: 24px; padding: 0 0 16px; align-items: start">
+
+<button class="hang" data-pick="01" aria-pressed="false" aria-label="Rayon 01 Terrain" style="all: unset; box-sizing: border-box; padding: 0 6%; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 10px; transform-origin: 50% 0; transition: transform .4s ease, opacity .4s; transform: scale(1); opacity: 1">
+<span class="gsw" style="position: relative; display: block; width: 100%; transform-origin: 50% 0"><svg class="hanger" viewBox="0 0 200 64" aria-hidden="true" style="position: relative; z-index: 1; display: block; width: 26%; transform: scaleX(1); margin: -6px auto 0; overflow: visible"><path d="M100 2 Q88 2 88 11 Q88 19 100 22 L100 32" fill="none" stroke="#B8955A" stroke-width="4" stroke-linecap="round"></path><path d="M14 56 Q60 36 100 32 Q140 36 186 56" fill="none" stroke="#5B3A26" stroke-width="8" stroke-linecap="round"></path></svg><span class="gimg" style="position: relative; z-index: 2; display: block; width: 94%; aspect-ratio: 0.84; margin: -24px auto 0; transform-origin: 50% 0; transition: transform .42s cubic-bezier(.22,1,.36,1)"><img src="img/g-chemise.png" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 0"></span><span class="gtag" style="position: absolute; z-index: 3; left: 56%; top: 34px; width: 44px; height: 22px; background: #F2EEE6; border-radius: 2px; box-shadow: 0 1px 3px rgba(43,18,38,.25); font-family: 'Space Mono', monospace; font-weight: 700; font-size: 11px; display: flex; align-items: center; justify-content: center; transform: rotate(-5deg)">01</span></span>
+<span style="font-family: 'Space Mono', monospace; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 22px">01</strong><span style="font-size: 14px; text-transform: uppercase">Terrain</span></span>
+</button>
+
+<button class="hang" data-pick="02" aria-pressed="false" aria-label="Rayon 02 Stratégie" style="all: unset; box-sizing: border-box; padding: 0 6%; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 10px; transform-origin: 50% 0; transition: transform .4s ease, opacity .4s; transform: scale(1); opacity: 1">
+<span class="gsw" style="position: relative; display: block; width: 100%; transform-origin: 50% 0"><svg class="hanger" viewBox="0 0 200 64" aria-hidden="true" style="position: relative; z-index: 1; display: block; width: 26%; transform: scaleX(.62); margin: -6px auto 0; overflow: visible"><path d="M100 2 Q88 2 88 11 Q88 19 100 22 L100 32" fill="none" stroke="#B8955A" stroke-width="4" stroke-linecap="round"></path><path d="M14 56 Q60 36 100 32 Q140 36 186 56" fill="none" stroke="#5B3A26" stroke-width="8" stroke-linecap="round"></path></svg><span class="gimg" style="position: relative; z-index: 2; display: block; width: 94%; aspect-ratio: 0.84; margin: -24px auto 0; transform-origin: 50% 0; transition: transform .42s cubic-bezier(.22,1,.36,1)"><img src="img/g-veste.png" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 0"></span><span class="gtag" style="position: absolute; z-index: 3; left: 56%; top: 34px; width: 44px; height: 22px; background: #F2EEE6; border-radius: 2px; box-shadow: 0 1px 3px rgba(43,18,38,.25); font-family: 'Space Mono', monospace; font-weight: 700; font-size: 11px; display: flex; align-items: center; justify-content: center; transform: rotate(4deg)">02</span></span>
+<span style="font-family: 'Space Mono', monospace; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 22px">02</strong><span style="font-size: 14px; text-transform: uppercase">Stratégie</span></span>
+</button>
+
+<button class="hang" data-pick="03" aria-pressed="false" aria-label="Rayon 03 Créatif" style="all: unset; box-sizing: border-box; padding: 0 6%; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 10px; transform-origin: 50% 0; transition: transform .4s ease, opacity .4s; transform: scale(1); opacity: 1">
+<span class="gsw" style="position: relative; display: block; width: 100%; transform-origin: 50% 0"><svg class="hanger" viewBox="0 0 200 64" aria-hidden="true" style="position: relative; z-index: 1; display: block; width: 26%; transform: scaleX(1); margin: -6px auto 0; overflow: visible"><path d="M100 2 Q88 2 88 11 Q88 19 100 22 L100 32" fill="none" stroke="#B8955A" stroke-width="4" stroke-linecap="round"></path><path d="M14 56 Q60 36 100 32 Q140 36 186 56" fill="none" stroke="#5B3A26" stroke-width="8" stroke-linecap="round"></path></svg><span class="gimg" style="position: relative; z-index: 2; display: block; width: 94%; aspect-ratio: 0.84; margin: -24px auto 0; transform-origin: 50% 0; transition: transform .42s cubic-bezier(.22,1,.36,1)"><img src="img/g-tshirt.png" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 0"></span><span class="gtag" style="position: absolute; z-index: 3; left: 56%; top: 34px; width: 44px; height: 22px; background: #F2EEE6; border-radius: 2px; box-shadow: 0 1px 3px rgba(43,18,38,.25); font-family: 'Space Mono', monospace; font-weight: 700; font-size: 11px; display: flex; align-items: center; justify-content: center; transform: rotate(-3deg)">03</span></span>
+<span style="font-family: 'Space Mono', monospace; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 22px">03</strong><span style="font-size: 14px; text-transform: uppercase">Créatif</span></span>
+</button>
+
+<button class="hang shoes-hang" id="shoesbtn" aria-expanded="false" aria-controls="reserve" aria-label="Rayon 04 · Création de contenu : ouvrir la réserve de vidéos" style="all: unset; box-sizing: border-box; padding: 0 6%; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 10px; transform-origin: 50% 0; transition: transform .4s ease, opacity .4s; transform: scale(1); opacity: 1">
+<span class="gstand" style="position: relative; display: block; width: 100%; transform-origin: 50% 0"><span class="gimg" style="position: relative; z-index: 2; display: block; width: 94%; aspect-ratio: 0.84; margin: -12px auto 0; transform-origin: 50% 0; transition: transform .42s cubic-bezier(.22,1,.36,1)"><img src="img/g-shox.png" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; filter: drop-shadow(0 10px 8px rgba(43,18,38,.25))"></span></span>
+<span style="font-family: 'Space Mono', monospace; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 22px">04</strong><span style="font-size: 14px; text-transform: uppercase">Création de contenu</span></span>
+</button>
+<div class="rack-me" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 6px">
+<button class="rack-bag" aria-label="Mon sac : le décrocher pour voir ce qu'il contient" style="all: unset; cursor: pointer; display: block; width: 88%; margin-top: -14px; transform-origin: 50% 0"><img src="img/sac-pend.png" alt="Mon sac Animae Supernova accroché au portant" style="display: block; width: 100%; height: auto"></button>
+<a href="#sac" class="hand-cta" style="font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; text-decoration: underline; text-underline-offset: 3px; color: #4A2040; padding: 6px 0"><span>Ouvre-moi</span></a>
+</div>
+</div>
+</div>
+
+<div id="pickhint">
+<p class="pick-hint" style="margin: 0; font-size: 18px; text-align: center; opacity: .8">Touchez un vêtement pour ouvrir son rayon.</p>
+</div>
+<div id="pickwrap" hidden>
+<div id="rayon-cards" class="zoomin" style="scroll-margin-top: 24px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px"><strong><span id="rt"></span></strong> · <span id="ri">Le travail exécuté pour de vrais clients, en agence et en boutique.</span></p>
+<div class="strip" style="display: grid; grid-auto-flow: column; grid-auto-columns: minmax(300px, 380px); gap: 20px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory">
+
+<article data-r="01" style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/lbc-cover.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">La Boîte Collector</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Responsable boutique · Lille · 2022–2023</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Terrain) Du comptoir à Instagram. Dix mois à faire vivre une boutique de sneakers, jusqu’au rendez-vous avec Puma.</p>
+<button data-open="0" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+<article data-r="01" style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/nathan-cover.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">Éditions Nathan</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Who Why What · Alternance · 2025–2026</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Agence) Faire découvrir des collections scolaires sur les réseaux. Mon rôle : trouver l’idée qui donne envie de les ouvrir.</p>
+<button data-open="1" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+<article data-r="01" style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/pharma-cover.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">Pharmactiv</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Who Why What · Alternance · 2025–2026</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Social media) Un brief mensuel, des thèmes santé. À moi de trouver les sujets, les angles et les formats qui donnent envie de lire.</p>
+<button data-open="2" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+<article data-r="02" hidden style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/atol-cover.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">Atol</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Challenge Atol × ESP · Mars 2026 · 18/20</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Insight) Des étudiants qui ne voient pas leurs débouchés, des opticiens qui ne voient pas la Gen Z. J’ai trouvé comment les faire se regarder.</p>
+<button data-open="3" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+<article data-r="02" hidden style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/spotify-kv.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">Spotify France</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Brief fictif · Mai 2026</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Planning) La Fête de la Musique, c’est le temps fort où toutes les marques parlent de musique. J’ai choisi de parler de ce qu’elle permet de dire.</p>
+<button data-open="4" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+<article data-r="02" hidden style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/mnt-cover.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">MNT · Newsletter LinkedIn</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Who Why What · 5 éditions</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Éditorial) Une mutuelle veut parler aux agents territoriaux sur LinkedIn. J’ai cherché ce qui les concerne vraiment, puis je l’ai écrit.</p>
+<button data-open="5" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+<article data-r="03" hidden style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/kaaris-cover.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">Kaaris × Air Jordan 11</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">A&amp;R Studios · Juin 2026 · Concept non officiel</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Culture) Une punchline de 2013, une paire noire vernie, un drop sans restock.</p>
+<button data-open="6" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+<article data-r="03" hidden style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/cf-cover.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">Contre-Feu</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Buzzman · Juillet 2026 · Concept non officiel</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Analyse de discours) J’ai étudié comment l’industrie du tabac a séduit pendant 70 ans. Puis j’ai retourné ses armes contre la puff.</p>
+<button data-open="7" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+<article data-r="03" hidden style="scroll-snap-align: start; background: #F2EEE6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column">
+<div aria-hidden="true" style="aspect-ratio: 4 / 5; background: #4A2040; background-image: linear-gradient(180deg, rgba(74,32,64,0) 45%, rgba(74,32,64,.92)), url(img/yard-p1.jpg); background-size: cover; background-position: center; color: #F2EEE6; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">Yard · Be There N°01</span></div>
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Candidature spontanée · Printemps 2026</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">(Brand content) « Ça fait plusieurs années que j’essaie de rejoindre Yard. » Alors je leur ai écrit un magazine.</p>
+<button data-open="8" style="align-self: flex-start; margin-top: 4px; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Voir la fiche produit →</button>
+</div>
+</article>
+
+</div>
+</div>
+</div>
+<div class="reels" id="reserve" hidden style="margin-top: 64px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 340px); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase">Rayon 04 · Création de contenu</p>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(34px, 4vw, 56px); line-height: .95">La réserve</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; max-width: 46ch">Mes décryptages face caméra pour les réseaux sociaux, rangés comme des paires. Une boîte, une vidéo : ouvrez celle qui vous parle.</p>
+<ol style="list-style: none; margin: 10px 0 0; padding: 0; border-bottom: 1px solid rgba(74,32,64,.25)"><li><button data-reel="0" class="reel-item" style="all: unset; cursor: pointer; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.25); width: 100%"><span style="font-family: 'Space Mono', monospace; font-size: 13px; padding-top: 4px">01</span><span><strong style="display: block; font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.02em">Hamza</strong><span style="font-size: 15px; opacity: .8">Les 10 ans de la réédition de « Zombie Life »</span></span></button></li><li><button data-reel="1" class="reel-item" style="all: unset; cursor: pointer; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.25); width: 100%"><span style="font-family: 'Space Mono', monospace; font-size: 13px; padding-top: 4px">02</span><span><strong style="display: block; font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.02em">Racer × New Rock</strong><span style="font-size: 15px; opacity: .8">Une collaboration décryptée</span></span></button></li><li><button data-reel="2" class="reel-item" style="all: unset; cursor: pointer; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.25); width: 100%"><span style="font-family: 'Space Mono', monospace; font-size: 13px; padding-top: 4px">03</span><span><strong style="display: block; font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.02em">Yard</strong><span style="font-size: 15px; opacity: .8">De l’urgence au festival</span></span></button></li><li><button data-reel="3" class="reel-item" style="all: unset; cursor: pointer; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.25); width: 100%"><span style="font-family: 'Space Mono', monospace; font-size: 13px; padding-top: 4px">04</span><span><strong style="display: block; font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.02em">adidas Originals · The Original Icon</strong><span style="font-size: 15px; opacity: .8">Une campagne analysée</span></span></button></li><li><button data-reel="4" class="reel-item" style="all: unset; cursor: pointer; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.25); width: 100%"><span style="font-family: 'Space Mono', monospace; font-size: 13px; padding-top: 4px">05</span><span><strong style="display: block; font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.02em">adidas × Jah Jah</strong><span style="font-size: 15px; opacity: .8">Megaride S2</span></span></button></li><li><button data-reel="5" class="reel-item" style="all: unset; cursor: pointer; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.25); width: 100%"><span style="font-family: 'Space Mono', monospace; font-size: 13px; padding-top: 4px">06</span><span><strong style="display: block; font-family: Inter, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.02em">Patta × Carhartt WIP</strong><span style="font-size: 15px; opacity: .8">Une collaboration décryptée</span></span></button></li></ol>
+</div>
+<div class="boxstack" style="position: relative; width: 100%; aspect-ratio: 432 / 991">
+<img src="img/boites.webp" alt="Six boîtes à chaussures transparentes empilées, une paire par vidéo" style="display: block; width: 100%; height: 100%; filter: drop-shadow(18px 24px 22px rgba(43,18,38,.28))">
+<svg viewBox="0 0 432 991" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible"><a href="#" data-reel="0" class="box-hot" aria-label="Ouvrir la vidéo : Hamza"><polygon points="8,50 252,8 281,163 37,206"/></a><a href="#" data-reel="1" class="box-hot" aria-label="Ouvrir la vidéo : Racer × New Rock"><polygon points="37,206 281,163 309,318 65,361"/></a><a href="#" data-reel="2" class="box-hot" aria-label="Ouvrir la vidéo : Yard"><polygon points="65,361 309,318 338,472 94,516"/></a><a href="#" data-reel="3" class="box-hot" aria-label="Ouvrir la vidéo : adidas Originals · The Original Icon"><polygon points="94,516 338,472 367,627 123,672"/></a><a href="#" data-reel="4" class="box-hot" aria-label="Ouvrir la vidéo : adidas × Jah Jah"><polygon points="123,672 367,627 395,782 151,828"/></a><a href="#" data-reel="5" class="box-hot" aria-label="Ouvrir la vidéo : Patta × Carhartt WIP"><polygon points="151,828 395,782 424,937 180,983"/></a></svg>
+</div>
+</div>
+</div>
+
+<div id="listv" hidden>
+<div style="display: flex; flex-direction: column; gap: 28px">
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 28px">01 · Terrain</h3>
+
+<button data-open="0" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">La Boîte Collector</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Responsable boutique · Lille · 2022–2023 · Voir la fiche →</span>
+</button>
+
+<button data-open="1" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">Éditions Nathan</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Who Why What · Alternance · 2025–2026 · Voir la fiche →</span>
+</button>
+
+<button data-open="2" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">Pharmactiv</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Who Why What · Alternance · 2025–2026 · Voir la fiche →</span>
+</button>
+
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 28px">02 · Stratégie</h3>
+
+<button data-open="3" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">Atol</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Challenge Atol × ESP · Mars 2026 · 18/20 · Voir la fiche →</span>
+</button>
+
+<button data-open="4" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">Spotify France</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Brief fictif · Mai 2026 · Voir la fiche →</span>
+</button>
+
+<button data-open="5" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">MNT · Newsletter LinkedIn</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Who Why What · 5 éditions · Voir la fiche →</span>
+</button>
+
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 28px">03 · Créatif</h3>
+
+<button data-open="6" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">Kaaris × Air Jordan 11</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">A&amp;R Studios · Juin 2026 · Concept non officiel · Voir la fiche →</span>
+</button>
+
+<button data-open="7" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">Contre-Feu</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Buzzman · Juillet 2026 · Concept non officiel · Voir la fiche →</span>
+</button>
+
+<button data-open="8" style="cursor: pointer; text-align: left; font: inherit; color: inherit; border: 0; background: #F2EEE6; border-radius: 10px; padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 18px">Yard · Be There N°01</strong>
+<span style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase">Candidature spontanée · Printemps 2026 · Voir la fiche →</span>
+</button>
+
+</div>
+
+</div>
+</div>
+</section>
+<div role="dialog" aria-modal="true" aria-label="Vidéo : Hamza" class="vfiche" data-v="0" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-v" aria-label="Fermer la vidéo et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%; display: flex; justify-content: center; background: #2B1226; height: calc(100vh - 48px); min-height: 560px"><video src="img/reels/c1.mp4" poster="img/reels/c1.jpg" controls playsinline preload="none" style="height: 100%; width: auto; max-width: 100%; display: block; background: #000"></video></div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 04 · Création de contenu</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(48px, 5.6vw, 96px); line-height: .9; letter-spacing: -0.065em">Hamza</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(26px, 2.8vw, 40px); line-height: 1; letter-spacing: -0.05em">Les 10 ans de la réédition de « Zombie Life »</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Décryptage)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Pourquoi rééditer un album ? J’explique le concept de réédition à travers les 10 ans de « Zombie Life ».</p>
+<div style="flex: 1"></div>
+<button class="next-v" data-reel="1" style="margin-top: 40px; align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; padding: 14px 20px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Vidéo suivante : Racer × New Rock →</button>
+</article>
+</div>
+</div>
+<div role="dialog" aria-modal="true" aria-label="Vidéo : Racer × New Rock" class="vfiche" data-v="1" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-v" aria-label="Fermer la vidéo et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%; display: flex; justify-content: center; background: #2B1226; height: calc(100vh - 48px); min-height: 560px"><video src="img/reels/c2.mp4" poster="img/reels/c2.jpg" controls playsinline preload="none" style="height: 100%; width: auto; max-width: 100%; display: block; background: #000"></video></div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 04 · Création de contenu</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(48px, 5.6vw, 96px); line-height: .9; letter-spacing: -0.065em">Racer × New Rock</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(26px, 2.8vw, 40px); line-height: 1; letter-spacing: -0.05em">Une collaboration décryptée</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Décryptage)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">La marque Racer et sa collaboration avec New Rock : je décrypte pourquoi elle est intéressante.</p>
+<div style="flex: 1"></div>
+<button class="next-v" data-reel="2" style="margin-top: 40px; align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; padding: 14px 20px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Vidéo suivante : Yard →</button>
+</article>
+</div>
+</div>
+<div role="dialog" aria-modal="true" aria-label="Vidéo : Yard" class="vfiche" data-v="2" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-v" aria-label="Fermer la vidéo et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%; display: flex; justify-content: center; background: #2B1226; height: calc(100vh - 48px); min-height: 560px"><video src="img/reels/c3.mp4" poster="img/reels/c3.jpg" controls playsinline preload="none" style="height: 100%; width: auto; max-width: 100%; display: block; background: #000"></video></div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 04 · Création de contenu</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(48px, 5.6vw, 96px); line-height: .9; letter-spacing: -0.065em">Yard</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(26px, 2.8vw, 40px); line-height: 1; letter-spacing: -0.05em">De l’urgence au festival</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Décryptage)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Comment un média est passé de l’urgence à la cérémonie des Flammes, puis à un festival.</p>
+<div style="flex: 1"></div>
+<button class="next-v" data-reel="3" style="margin-top: 40px; align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; padding: 14px 20px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Vidéo suivante : adidas Originals →</button>
+</article>
+</div>
+</div>
+<div role="dialog" aria-modal="true" aria-label="Vidéo : adidas Originals · The Original Icon" class="vfiche" data-v="3" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-v" aria-label="Fermer la vidéo et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%; display: flex; justify-content: center; background: #2B1226; height: calc(100vh - 48px); min-height: 560px"><video src="img/reels/c4.mp4" poster="img/reels/c4.jpg" controls playsinline preload="none" style="height: 100%; width: auto; max-width: 100%; display: block; background: #000"></video></div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 04 · Création de contenu</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(48px, 5.6vw, 96px); line-height: .9; letter-spacing: -0.065em">adidas Originals</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(26px, 2.8vw, 40px); line-height: 1; letter-spacing: -0.05em">« The Original Icon »</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Analyse de campagne)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">J’analyse « The Original Icon », la campagne d’adidas Originals autour de la Superstar.</p>
+<div style="flex: 1"></div>
+<button class="next-v" data-reel="4" style="margin-top: 40px; align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; padding: 14px 20px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Vidéo suivante : adidas × Jah Jah →</button>
+</article>
+</div>
+</div>
+<div role="dialog" aria-modal="true" aria-label="Vidéo : adidas × Jah Jah" class="vfiche" data-v="4" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-v" aria-label="Fermer la vidéo et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%; display: flex; justify-content: center; background: #2B1226; height: calc(100vh - 48px); min-height: 560px"><video src="img/reels/c5.mp4" poster="img/reels/c5.jpg" controls playsinline preload="none" style="height: 100%; width: auto; max-width: 100%; display: block; background: #000"></video></div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 04 · Création de contenu</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(48px, 5.6vw, 96px); line-height: .9; letter-spacing: -0.065em">adidas × Jah Jah</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(26px, 2.8vw, 40px); line-height: 1; letter-spacing: -0.05em">Megaride S2</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Décryptage)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Je décrypte la collaboration adidas × Jah Jah sur la Megaride S2.</p>
+<div style="flex: 1"></div>
+<button class="next-v" data-reel="5" style="margin-top: 40px; align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; padding: 14px 20px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Vidéo suivante : Patta × Carhartt WIP →</button>
+</article>
+</div>
+</div>
+<div role="dialog" aria-modal="true" aria-label="Vidéo : Patta × Carhartt WIP" class="vfiche" data-v="5" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-v" aria-label="Fermer la vidéo et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%; display: flex; justify-content: center; background: #2B1226; height: calc(100vh - 48px); min-height: 560px"><video src="img/reels/c6.mp4" poster="img/reels/c6.jpg" controls playsinline preload="none" style="height: 100%; width: auto; max-width: 100%; display: block; background: #000"></video></div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 04 · Création de contenu</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(48px, 5.6vw, 96px); line-height: .9; letter-spacing: -0.065em">Patta × Carhartt WIP</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(26px, 2.8vw, 40px); line-height: 1; letter-spacing: -0.05em">Une collaboration décryptée</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Décryptage)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Je décrypte la collaboration entre Patta et Carhartt WIP.</p>
+<div style="flex: 1"></div>
+<button class="next-v" data-reel="0" style="margin-top: 40px; align-self: flex-start; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; padding: 14px 20px; border: none; background: #4A2040; color: #F2EEE6; cursor: pointer">Vidéo suivante : Hamza →</button>
+</article>
+</div>
+</div>
+
+<div class="tkw" style="background: #4A2040; color: #F2EEE6; overflow: hidden; padding: 14px 0; font-family: 'Space Mono', monospace; font-size: 15px; text-transform: uppercase" aria-hidden="true">
+<div class="tk"><span>En recherche d'alternance</span><span style="color: #7FCDC8">★</span><span>Disponible dès janvier 2027</span><span style="color: #7FCDC8">★</span><span>4 j entreprise / 1 j école</span><span style="color: #7FCDC8">★</span><span>Brand content · Stratégie créative · Entertainment</span><span style="color: #7FCDC8">★</span><span>En recherche d'alternance</span><span style="color: #7FCDC8">★</span><span>Disponible dès janvier 2027</span><span style="color: #7FCDC8">★</span><span>4 j entreprise / 1 j école</span><span style="color: #7FCDC8">★</span><span>Brand content · Stratégie créative · Entertainment</span><span style="color: #7FCDC8">★</span></div>
+</div>
+
+<section id="sac" aria-label="À propos : mon sac" style="max-width: 1360px; margin: 0 auto; padding: 72px 40px 56px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 72px); line-height: 1"><span class="t-title">Et dans mon sac&nbsp;?</span></h2>
+<p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase">À propos · ce qu'il y a dans mon sac</p>
+</div>
+<div class="sac-grid" style="display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: 40px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<button class="hang" id="bagbtn" aria-expanded="false" aria-label="Ouvrir le sac pour voir ce qu'il contient" style="all: unset; cursor: pointer; position: relative; display: block; transform-origin: 50% 0">
+<img class="sac-still" src="img/sac-chaise.png" alt="Mon sac Animae Supernova posé sur une chaise recouverte de fourrure" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 18px rgba(43,18,38,.22))">
+
+</button>
+<div class="if-open">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<button id="closebtn" style="font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase; padding: 8px 14px; border-radius: 999px; border: none; background: transparent; color: #4A2040; text-decoration: underline; cursor: pointer">Tout ramasser</button>
+</div>
+</div>
+</div>
+
+<div class="if-closed">
+<div style="align-self: center; display: flex; flex-direction: column; gap: 14px; max-width: 520px">
+<p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(26px, 3vw, 38px); line-height: 1.15">Les vêtements montrent mon travail. Le sac montre qui je suis.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Appuyez sur le sac pour voir ce qu'il contient.</p>
+</div>
+</div>
+
+<div class="if-open">
+<div class="spill flat" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: start">
+<img class="flat-bag" src="img/sac-ouvert.png" alt="Mon sac ouvert, couché : tout ce qu'il contient en est sorti" style="display: block; width: 100%; height: auto; grid-column: span 2"><img class="flat-front" src="img/sac-ouvert-front.png" alt="" aria-hidden="true" style="display: none">
+
+<article class="obj phone" style="--r: -2deg; position: relative; width: 100%; max-width: 300px; aspect-ratio: 9 / 18; background: #1D1D21; border-radius: 48px; padding: 9px; box-shadow: 0 14px 28px rgba(43,18,38,.28), inset 0 0 0 1.5px #44444A">
+<h3 style="position: absolute; left: 4px; top: -34px; margin: 0; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; color: #4A2040; white-space: nowrap">Mes logiciels</h3>
+<span aria-hidden="true" style="position: absolute; width: 4px; background: #2A2A2F; border-radius: 2px; left: -4px; top: 18%; height: 26px"></span><span aria-hidden="true" style="position: absolute; width: 4px; background: #2A2A2F; border-radius: 2px; left: -4px; top: 26%; height: 46px"></span><span aria-hidden="true" style="position: absolute; width: 4px; background: #2A2A2F; border-radius: 2px; left: -4px; top: 35%; height: 46px"></span><span aria-hidden="true" style="position: absolute; width: 4px; background: #2A2A2F; border-radius: 2px; right: -4px; top: 28%; height: 70px"></span>
+<div style="position: relative; height: 100%; background: radial-gradient(120% 80% at 20% 0%, #B9C9A6 0%, #9CAF88 35%, #6E5A6A 75%, #4A2040 100%); border-radius: 40px; padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 18px; overflow: hidden">
+<div aria-hidden="true" style="display: flex; justify-content: space-between; align-items: center; height: 26px; padding: 0 10px; font-family: Inter, sans-serif; font-weight: 600; font-size: 13px; color: #FFFFFF"><span>9:41</span><span style="width: 84px; height: 24px; border-radius: 12px; background: #0B0B0D"></span><span style="font-size: 11px; letter-spacing: 1px">●●● ▮</span></div>
+
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 6px">
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/canva.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Canva</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/photoshop.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Photoshop</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/capcut.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">CapCut</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)">iM</span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">iMovie</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/lightroom.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Lightroom</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/hootsuite.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Hootsuite</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)">Mc</span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Metricool</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/instagram.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Instagram</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/tiktok.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">TikTok</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/linkedin.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">LinkedIn</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/facebook.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Facebook</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/shopify.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Shopify</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/claude.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Claude</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/chatgpt.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">ChatGPT</span></li>
+
+<li style="display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center"><span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 12px; background: #FFFFFF; color: #4A2040; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; box-shadow: 0 1px 4px rgba(0,0,0,.16), inset 0 0 0 1px rgba(0,0,0,.06)"><img src="img/apps/gemini.svg" alt="" style="width: 30px; height: 30px; object-fit: contain"></span><span style="font-size: 11px; line-height: 1.2; color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,.35)">Gemini</span></li>
+
+</ul>
+<span aria-hidden="true" style="position: absolute; left: 50%; bottom: 8px; width: 104px; height: 4px; margin-left: -52px; border-radius: 2px; background: #FFFFFF; opacity: .9"></span>
+</div>
+</article>
+
+<article class="obj passport" style="--r: 3deg; display: flex; flex-direction: column; gap: 12px; max-width: 380px">
+<h3 style="margin: 0; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase">Mes langues</h3>
+<svg viewBox="0 0 360 236" role="img" aria-label="Mon passeport ouvert, page des visas : tampon Français natif, tampon Anglais B2, tampon Italien B1" style="display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 10px 18px rgba(43,18,38,.22))"><defs><filter id="ink" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.5"/><feComposite in="SourceGraphic" operator="in"/></filter><pattern id="guil" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M4.5 0 L9 4.5 L4.5 9 L0 4.5 Z" fill="none" stroke="#DCD6CC" stroke-width=".4"/><circle cx="4.5" cy="4.5" r=".5" fill="#E2DCD2"/></pattern><path id="fT" d="M -36 0 A 36 36 0 0 1 36 0"/><path id="fB" d="M -43 0 A 43 43 0 0 0 43 0"/><linearGradient id="spine" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#000" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs><rect x="2" y="2" width="356" height="232" rx="7" fill="#EFEBE4"/><rect x="2" y="2" width="356" height="232" rx="7" fill="url(#guil)"/><g fill="none" stroke="#D9C9B8" stroke-width=".8" opacity=".8"><circle cx="92" cy="124" r="62"/><line x1="42.4" y1="86.8" x2="141.6" y2="86.8"/><line x1="32.9" y1="105.4" x2="151.1" y2="105.4"/><line x1="30.0" y1="124.0" x2="154.0" y2="124.0"/><line x1="32.9" y1="142.6" x2="151.1" y2="142.6"/><line x1="42.4" y1="161.2" x2="141.6" y2="161.2"/><ellipse cx="92" cy="124" rx="21.7" ry="62"/><ellipse cx="92" cy="124" rx="43.4" ry="62"/><circle cx="270" cy="118" r="62"/><line x1="220.4" y1="80.8" x2="319.6" y2="80.8"/><line x1="210.9" y1="99.4" x2="329.1" y2="99.4"/><line x1="208.0" y1="118.0" x2="332.0" y2="118.0"/><line x1="210.9" y1="136.6" x2="329.1" y2="136.6"/><line x1="220.4" y1="155.2" x2="319.6" y2="155.2"/><ellipse cx="270" cy="118" rx="21.7" ry="62"/><ellipse cx="270" cy="118" rx="43.4" ry="62"/></g><rect x="166" y="2" width="28" height="232" fill="url(#spine)"/><line x1="180" y1="8" x2="180" y2="228" stroke="#B9B1A4" stroke-width=".8" stroke-dasharray="4 3"/><g transform="translate(86 92) rotate(-10)" filter="url(#ink)" fill="none" stroke="#2E5DA8"><circle r="52" stroke-width="2.4"/><circle r="47" stroke-width=".9"/><text font-family="Space Mono, monospace" font-size="7.5" letter-spacing="1.6" fill="#2E5DA8" stroke="none"><textPath href="#fT" startOffset="50%" text-anchor="middle">LANGUE MATERNELLE</textPath></text><text font-family="Space Mono, monospace" font-size="7.5" letter-spacing="1.6" fill="#2E5DA8" stroke="none"><textPath href="#fB" startOffset="50%" text-anchor="middle">· FRANCE ·</textPath></text><g fill="#2E5DA8" transform="translate(0 -18) scale(.9)"><path d="M0 -6 L1.2 -2 L6 1 L6 2.2 L1.2 1 L1 4 L2.6 5.2 L2.6 6.2 L0 5.4 L-2.6 6.2 L-2.6 5.2 L-1 4 L-1.2 1 L-6 2.2 L-6 1 L-1.2 -2 Z" stroke="none"/></g><text y="5" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="13" fill="#2E5DA8" stroke="none">FRANÇAIS</text><text y="20" text-anchor="middle" font-family="Space Mono, monospace" font-weight="700" font-size="9" letter-spacing="1.5" fill="#2E5DA8" stroke="none">NATIF</text></g><g transform="translate(206 58) rotate(-4)" filter="url(#ink)" fill="none" stroke="#C8394A"><rect x="-58" y="-30" width="116" height="60" rx="5" stroke-width="2.4"/><rect x="-53" y="-25" width="106" height="50" rx="3" stroke-width=".9"/><text y="4" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="17" fill="#C8394A" stroke="none">ENGLISH</text><text y="19" text-anchor="middle" font-family="Space Mono, monospace" font-weight="700" font-size="11" letter-spacing="2" fill="#C8394A" stroke="none">B2</text><g fill="#C8394A" transform="translate(-38 15) rotate(60) scale(.75)"><path d="M0 -6 L1.2 -2 L6 1 L6 2.2 L1.2 1 L1 4 L2.6 5.2 L2.6 6.2 L0 5.4 L-2.6 6.2 L-2.6 5.2 L-1 4 L-1.2 1 L-6 2.2 L-6 1 L-1.2 -2 Z" stroke="none"/></g><g fill="#C8394A" transform="translate(38 15) rotate(-60) scale(.75)"><path d="M0 -6 L1.2 -2 L6 1 L6 2.2 L1.2 1 L1 4 L2.6 5.2 L2.6 6.2 L0 5.4 L-2.6 6.2 L-2.6 5.2 L-1 4 L-1.2 1 L-6 2.2 L-6 1 L-1.2 -2 Z" stroke="none"/></g><text y="-13" text-anchor="middle" font-family="Space Mono, monospace" font-size="6.5" letter-spacing="1.6" fill="#C8394A" stroke="none">· ANGLAIS ·</text></g><g transform="translate(276 160) rotate(8)" filter="url(#ink)" fill="none" stroke="#1F8A5B"><ellipse rx="58" ry="40" stroke-width="2.4"/><ellipse rx="52" ry="34" stroke-width=".9"/><g fill="#1F8A5B" transform="translate(0 -20) rotate(90) scale(.75)"><path d="M0 -6 L1.2 -2 L6 1 L6 2.2 L1.2 1 L1 4 L2.6 5.2 L2.6 6.2 L0 5.4 L-2.6 6.2 L-2.6 5.2 L-1 4 L-1.2 1 L-6 2.2 L-6 1 L-1.2 -2 Z" stroke="none"/></g><text y="2" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="15" fill="#1F8A5B" stroke="none">ITALIANO</text><text y="18" text-anchor="middle" font-family="Space Mono, monospace" font-weight="700" font-size="11" letter-spacing="2" fill="#1F8A5B" stroke="none">B1</text></g></svg>
+</article>
+
+<article class="obj carnet" style="--r: 1.5deg; grid-column: span 2; position: relative; background: #1E1C1D; border-radius: 10px; padding: 7px; box-shadow: 0 10px 22px rgba(43,18,38,.25)">
+<h3 style="position: absolute; left: 4px; top: -34px; margin: 0; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 14px; text-transform: uppercase; color: #4A2040; white-space: nowrap">Qui je suis</h3>
+<span aria-hidden="true" style="position: absolute; z-index: 0; left: 62%; bottom: -34px; width: 11px; height: 44px; background: #4B4A4C; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 88%, 0 100%)"></span>
+<span aria-hidden="true" style="position: absolute; z-index: 2; right: -7px; top: 46%; width: 12px; height: 30px; background: #111; border-radius: 2px"></span>
+<div class="carnet-pages" style="position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-radius: 3px; overflow: hidden">
+<div style="padding: 20px 24px 26px 26px; background-color: #FBFBF9; background-image: repeating-linear-gradient(#FBFBF9 0 33px, #CFCFCF 33px 34px); background-position: 0 21px; box-shadow: inset -14px 0 16px -12px rgba(0,0,0,.22); border-right: 1px dashed #C9C9C9; display: flex; flex-direction: column; gap: 0">
+<h3 style="margin: 0; height: 34px; line-height: 34px; font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase; color: #4A2040">Soft skills</h3>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 34px; color: #2B1226">
+<li>Curiosité</li><li>Créativité</li><li>Rigueur</li><li>Sens du détail</li><li>Aisance relationnelle</li><li>Adaptabilité</li><li>Esprit d’équipe</li>
+</ul>
+</div>
+<div style="padding: 20px 26px 26px 24px; background-color: #FBFBF9; background-image: repeating-linear-gradient(#FBFBF9 0 33px, #CFCFCF 33px 34px); background-position: 0 21px; box-shadow: inset 14px 0 16px -12px rgba(0,0,0,.22); display: flex; flex-direction: column; gap: 0">
+<h3 style="margin: 0; height: 34px; line-height: 34px; font-family: 'Space Mono', monospace; font-size: 13px; text-transform: uppercase; color: #4A2040">Ce que j’aime</h3>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 34px; color: #2B1226">
+<li>La musique</li><li>Les concerts</li><li>Les expos</li><li>La sneakers culture</li><li>La création de contenu</li><li>La lecture (j’essaie de m’y remettre)</li>
+</ul>
+</div>
+</div>
+</article>
+
+<article class="obj badge" style="--r: -1.5deg; grid-column: span 2; position: relative; display: flex; flex-direction: column; align-items: center; padding-top: 0">
+<h3 style="position: absolute; left: 0; top: 40px; margin: 0; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase">Mon badge</h3>
+<span aria-hidden="true" style="display: block; width: 34px; height: 110px; background-color: #FAFAFA; background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0 2px, transparent 2px 5px), repeating-linear-gradient(0deg, rgba(0,0,0,.05) 0 2px, transparent 2px 6px); box-shadow: inset 3px 0 4px rgba(0,0,0,.08), inset -3px 0 4px rgba(0,0,0,.08)"></span>
+<svg aria-hidden="true" viewBox="0 0 60 92" style="display: block; width: 46px; height: auto; margin-top: -14px; position: relative; z-index: 2"><defs><linearGradient id="chrome" x1="0" x2="1"><stop offset="0" stop-color="#7E8288"/><stop offset=".35" stop-color="#F4F5F7"/><stop offset=".6" stop-color="#A9ADB3"/><stop offset="1" stop-color="#5E6268"/></linearGradient></defs><path d="M17 4 Q30 -3 43 4 L41 22 Q30 26 19 22 Z" fill="none" stroke="url(#chrome)" stroke-width="5"/><rect x="24" y="22" width="12" height="12" rx="3" fill="url(#chrome)"/><path d="M30 34 C18 40 18 60 24 74 Q30 88 36 74 C40 62 40 46 33 38" fill="none" stroke="url(#chrome)" stroke-width="5.5" stroke-linecap="round"/><path d="M37 46 L50 50 L48 54 L36 51" fill="url(#chrome)"/><circle cx="31" cy="47" r="2.4" fill="#6E7278"/></svg>
+<div style="position: relative; width: min(100%, 380px); margin-top: -8px; padding: 46px 14px 16px; border-radius: 16px; background: rgba(255,255,255,.5); border: 1.5px solid rgba(255,255,255,.9); box-shadow: 0 14px 28px rgba(43,18,38,.22), inset 0 0 0 4px rgba(255,255,255,.35); backdrop-filter: blur(2px)">
+<span aria-hidden="true" style="position: absolute; top: 14px; left: 50%; width: 64px; height: 12px; margin-left: -32px; border-radius: 6px; background: #9CAF88; box-shadow: inset 0 1px 2px rgba(0,0,0,.25)"></span>
+<span aria-hidden="true" style="position: absolute; top: 12px; left: 18%; width: 15px; height: 15px; border-radius: 50%; background: #9CAF88; box-shadow: inset 0 1px 2px rgba(0,0,0,.25)"></span>
+<span aria-hidden="true" style="position: absolute; top: 12px; right: 18%; width: 15px; height: 15px; border-radius: 50%; background: #9CAF88; box-shadow: inset 0 1px 2px rgba(0,0,0,.25)"></span>
+<div style="background: #F7F7F8; color: #141418; border-radius: 8px; padding: 22px 20px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; border-bottom: 2px solid #141418; padding-bottom: 10px"><strong style="font-family: Inter, sans-serif; font-weight: 800; font-size: 34px; line-height: .95; letter-spacing: -.03em; text-transform: uppercase">Brand<br>content card</strong><span style="font-family: Inter, sans-serif; font-weight: 700; font-size: 14px">2027</span></div>
+<span style="font-family: Inter, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .02em; text-transform: uppercase">Brand content // Stratégie créative</span>
+<img src="img/badge-photo.jpg" alt="Portrait de Nelly Ngoumé" style="display: block; width: 46%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; align-self: center; margin: 4px 0">
+<div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 7px 0 4px; border-bottom: 1.5px solid #2B2B30; font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; letter-spacing: .02em; text-transform: uppercase"><span>Name</span><span style="text-align: right">N. Ngoumé</span></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 7px 0 4px; border-bottom: 1.5px solid #2B2B30; font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; letter-spacing: .02em; text-transform: uppercase"><span>Focus</span><span style="text-align: right">Brand content · Entertainment</span></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 7px 0 4px; border-bottom: 1.5px solid #2B2B30; font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; letter-spacing: .02em; text-transform: uppercase"><span>Études</span><span style="text-align: right">Mastère · ESP Paris</span></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 7px 0 4px; border-bottom: 1.5px solid #2B2B30; font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; letter-spacing: .02em; text-transform: uppercase"><span>IG</span><span style="text-align: right">@nellyngm</span></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 7px 0 4px; border-bottom: 1.5px solid #2B2B30; font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; letter-spacing: .02em; text-transform: uppercase"><span>Email</span><span style="text-align: right">nellyngm1@gmail.com</span></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 7px 0 4px; border-bottom: 1.5px solid #2B2B30; font-family: Inter, sans-serif; font-weight: 600; font-size: 12px; letter-spacing: .02em; text-transform: uppercase"><span>Dispo</span><span style="text-align: right">Janvier 2027 · 4j / 1j</span></div></div>
+
+</div>
+</div>
+</article>
+
+</div>
+<p style="margin: 8px 0 0; max-width: 720px; background: #4A2040; color: #F2EEE6; border-radius: 8px; padding: 14px 16px; font-size: 18px; line-height: 1.5"><strong>Ce que je recherche :</strong> une alternance en brand content ou en stratégie de contenu (entertainment, musique, mode, agence créative). Disponible dès janvier 2027, 4 jours en entreprise / 1 jour à l'école.</p>
+</div>
+</div>
+</section>
+
+<section id="caisse" aria-label="La caisse : me contacter" style="background: #4A2040; color: #F2EEE6; padding: 88px 24px 96px">
+<div style="max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 420px) 250px; gap: 48px; align-items: center" class="caisse-grid">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-family: 'Space Mono', monospace; font-size: 14px; text-transform: uppercase; color: #7FCDC8">La caisse</p>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(44px, 6vw, 84px); line-height: .95">On passe en caisse&nbsp;?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 520px">Je cherche une alternance en brand content ou en stratégie de contenu, dans l’entertainment, la musique, la mode ou en agence créative. Disponible dès janvier 2027, 4 jours en entreprise / 1 jour à l’école.</p>
+</div>
+<div class="ticket" style="background: #F2EEE6; color: #4A2040; font-family: 'Space Mono', monospace; font-size: 15px; line-height: 1.7; padding: 32px 28px 40px; transform: rotate(1.5deg); box-shadow: 0 18px 0 rgba(0,0,0,.18); -webkit-mask: radial-gradient(10px at 50% 100%, #0000 98%, #000) 50% 100% / 20px 100% repeat-x; mask: radial-gradient(10px at 50% 100%, #0000 98%, #000) 50% 100% / 20px 100% repeat-x">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 2px">
+<strong style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 26px; letter-spacing: -0.01em">La Boutique</strong>
+<span>Nelly Ngoumé · Paris</span>
+<span>Ticket n° 2027</span>
+</div>
+<div aria-hidden="true" style="border-top: 2px dashed #4A2040; margin: 18px 0"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span>1 × Terrain</span><span style="text-align: right">3 projets</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span>1 × Stratégie</span><span style="text-align: right">3 projets</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span>1 × Créatif</span><span style="text-align: right">3 projets</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span>1 × Création de contenu</span><span style="text-align: right">6 projets</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap"><span>1 × Sac</span><span style="text-align: right">ouvert</span></div>
+</div>
+<div aria-hidden="true" style="border-top: 2px dashed #4A2040; margin: 18px 0"></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-weight: 700; font-size: 17px; text-transform: uppercase"><span>Total</span><span style="text-align: right">1 alternance</span></div>
+<div aria-hidden="true" style="border-top: 2px dashed #4A2040; margin: 18px 0"></div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<li><span style="display: block; font-size: 12px; text-transform: uppercase">E-mail</span><a href="mailto:nellyngm1@gmail.com" style="font-weight: 700; word-break: break-all">nellyngm1@gmail.com</a></li>
+<li><span style="display: block; font-size: 12px; text-transform: uppercase">LinkedIn</span><a href="https://www.linkedin.com/in/nelly-ngoum%C3%A9-475596285" style="font-weight: 700; word-break: break-all">linkedin.com/in/nelly-ngoumé-475596285</a></li>
+<li><span style="display: block; font-size: 12px; text-transform: uppercase">Instagram · TikTok</span><strong>@nellyngm</strong></li>
+</ul>
+<a href="CV_Nelly_Ngoume_web.pdf" download="CV_Nelly_Ngoume.pdf" target="_blank" rel="noopener" style="display: block; margin-top: 22px; text-align: center; padding: 16px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-weight: 700; text-transform: uppercase">Télécharger mon CV</a>
+<div aria-hidden="true" style="margin: 22px auto 0; height: 48px; width: 80%; background: repeating-linear-gradient(90deg, #4A2040 0 2px, transparent 2px 5px, #4A2040 5px 9px, transparent 9px 11px, #4A2040 11px 12px, transparent 12px 16px)"></div>
+<p style="margin: 18px 0 0; text-align: center">Merci de votre visite.<br>À très vite en entretien.</p>
+</div>
+<img class="caisse-me" src="img/nelly-pied-cut.png" alt="Moi, en pied, avec mon sac" style="display: block; width: 100%; height: auto; margin: 0 0 -96px -70px; align-self: end; position: relative; z-index: 2; filter: drop-shadow(0 18px 24px rgba(0,0,0,.35))">
+</div>
+</section>
+<footer style="background: #4A2040; color: #F2EEE6; border-top: 1px solid rgba(242,238,230,.25); padding: 18px 24px; font-family: 'Space Mono', monospace; font-size: 13px; text-align: center">Nelly Ngoumé · Portfolio 2027</footer>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : La Boîte Collector" class="fiche" data-f="0" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/lbc-cover.jpg" alt="Logo de La Boîte Collector" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: cover; background: transparent; display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 01 · Terrain</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">La Boîte Collector</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">Responsable boutique · Lille</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Terrain)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Du comptoir à Instagram. Dix mois à faire vivre une boutique de sneakers, jusqu’au rendez-vous avec Puma.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>Une boutique de sneakers à dimension culturelle et musicale, qui doit exister autant sur Instagram qu’au comptoir.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Relier chaque paire à un lieu de la ville qui a du sens pour elle : la règle « 1 paire, 1 lieu ».</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Le compte Instagram au quotidien, les shootings, le blog et les événements, en plus de la boutique.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Poste</dt><dd style="margin: 0; text-align: right">Responsable boutique</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Dates</dt><dd style="margin: 0; text-align: right">Novembre 2022 – août 2023</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Instagram</dt><dd style="margin: 0; text-align: right">Un compte d’environ 17 000 abonnés, que j’ai animé au quotidien</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Contenus</dt><dd style="margin: 0; text-align: right">Stories chaque jour, shootings « 1 paire, 1 lieu »</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Blog</dt><dd style="margin: 0; text-align: right">J’ai trouvé le nom « Blog à part » et écrit ses articles (mis en ligne en 2024, après mon départ)</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Événements</dt><dd style="margin: 0; text-align: right">Dédicaces, les 12 ans de la boutique, le rendez-vous avec Puma</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Site</dt><dd style="margin: 0; text-align: right">Shopify : fiches produits rédigées pour le SEO</dd></div>
+
+</dl>
+
+
+
+<details class="detail" style="border-top: 1px solid rgba(74,32,64,.22); margin-top: 24px; padding-top: 12px">
+<summary style="cursor: pointer; font-size: 17px; font-weight: 500; padding: 6px 0">Le projet en détail</summary>
+<dl style="margin: 12px 0 0; display: flex; flex-direction: column; gap: 16px">
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">En boutique</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Ouverture, fermeture, caisse, colis, stock, inventaire et vente. Relations avec les ambassadeurs de marques, dont un rendez-vous avec Puma pour faire entrer la marque en boutique.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Instagram</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Environ 17 000 abonnés : réponses aux commentaires, stories presque tous les jours, animation de la communauté.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Shootings</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Chaque paire reçue photographiée dans un lieu de la ville cohérent avec elle.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Site Shopify</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Rédaction des fiches produits, pensées pour le référencement naturel (SEO), et articles du « Blog à part », dont j’ai trouvé le nom.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Événements</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Séances de dédicaces et les 12 ans de la boutique.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Pourquoi ce projet</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Mon premier pied dans la communication. Relier un produit à une culture, c’était déjà de la direction créative.</dd></div>
+
+</dl>
+</details>
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="1" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : Éditions Nathan →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/lbc-xt6.jpg" alt="Shooting « 1 paire, 1 lieu » : Salomon XT-6 contre un arbre" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/lbc-karhu.jpg" alt="Karhu sur fond vert" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/lbc-xt4-side.jpg" alt="Salomon XT-4 sur une marche en béton" loading="lazy" style="width: 100%; aspect-ratio: 1206 / 750; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/lbc-xt4-stack.jpg" alt="Paire de XT-4 empilée" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/lbc-xt4-close.jpg" alt="Détail des XT-4 Salomon Lab" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/lbc-blog.jpg" alt="Page « Blog à part » du site de la boutique" loading="lazy" style="width: 100%; aspect-ratio: 1600 / 1052; object-fit: cover; display: block">
+
+</div>
+
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Photos et contenus : moi · Compte Instagram de la boutique</p>
+</div>
+</div>
+</div>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : Éditions Nathan" class="fiche" data-f="1" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/nathan-cover.jpg" alt="Logo des Éditions Nathan" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: cover; background: transparent; display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 01 · Terrain</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">Éditions Nathan</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">En agence · Who Why What</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Agence)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Faire découvrir des collections scolaires sur les réseaux. Mon rôle : trouver l’idée qui donne envie de les ouvrir.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>Faire découvrir les collections Nathan aux élèves, à travers les contenus.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Pour la rentrée 2026, « Hack ta rentrée » : des influenceurs dans une posture de « grand frère ».</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Le concept et son nom, les contenus, le sourcing des influenceurs, le contact avec leurs agents et la présentation au client.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Compte</dt><dd style="margin: 0; text-align: right">@_nathan_plus sur Instagram</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Poste</dt><dd style="margin: 0; text-align: right">Social media manager du compte, en alternance</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Dates</dt><dd style="margin: 0; text-align: right">Septembre 2025 – septembre 2026</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Ma part</dt><dd style="margin: 0; text-align: right">Éditos, idées de contenus présentées au client, brief à l’équipe créa</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Temps fort</dt><dd style="margin: 0; text-align: right">« Nathan Hack ta rentrée », avec les créateurs snaachez et sophiezhouu</dd></div>
+
+</dl>
+
+<div style="border-top: 1px solid rgba(74,32,64,.22); padding-top: 18px; margin-top: 0; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 15px; opacity: .75">Résultat</p>
+<p style="margin: 0; font-weight: 500; font-size: 26px; line-height: 1.15; letter-spacing: -0.045em">Concept « Hack ta rentrée » validé par le client, diffusé à la rentrée 2026, après la fin de mon alternance</p>
+</div>
+
+
+
+<details class="detail" style="border-top: 1px solid rgba(74,32,64,.22); margin-top: 24px; padding-top: 12px">
+<summary style="cursor: pointer; font-size: 17px; font-weight: 500; padding: 6px 0">Le projet en détail</summary>
+<dl style="margin: 12px 0 0; display: flex; flex-direction: column; gap: 16px">
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Ma méthode</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Je construisais les éditos à partir d’une thématique : temps forts, angles, formats, calendrier. Les idées de contenus étaient les miennes : je les présentais au client, puis, une fois validées, je briefais l’équipe créa.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">« Nathan Hack ta rentrée »</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Pour la rentrée 2026 : le concept et son nom, les contenus, le sourcing d’influenceurs dans une posture de « grand frère », l’envoi des livres, le contact avec leurs agents, puis la présentation en rendez-vous client. L’opération a été portée par deux créateurs : snaachez et sophiezhouu.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Volume</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Jusqu’à 20 reels, 15 carrousels et 5 mèmes par mois.</dd></div>
+
+</dl>
+</details>
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="2" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : Pharmactiv →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/nathan-reel-1.jpg" alt="« Hack ta rentrée » : reel avec le créateur snaachez" loading="lazy" style="width: 100%; aspect-ratio: 1185 / 1882; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/nathan-reel-2.jpg" alt="« Hack ta rentrée » : reel avec la créatrice sophiezhouu" loading="lazy" style="width: 100%; aspect-ratio: 1185 / 1882; object-fit: cover; display: block">
+
+</div>
+
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 15px; opacity: .75">Carrousel « 3 habitudes dès la rentrée », 6 slides</p>
+<div class="carou" aria-label="Carrousel « 3 habitudes dès la rentrée », 6 slides" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px">
+
+<img src="img/nathan-c1.jpg" alt="Slide 1 : « Ton toi de juin te dira merci si… tu prends ces 3 habitudes dès la rentrée »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/nathan-c2.jpg" alt="Slide 2 : « Noter tous tes devoirs »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/nathan-c3.jpg" alt="Slide 3 : « Ranger tes cours au fur et à mesure »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/nathan-c4.jpg" alt="Slide 4 : « Poser des questions quand tu ne comprends pas »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/nathan-c5.jpg" alt="Slide 5 : « Les grandes réussites viennent souvent de petites habitudes simples »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/nathan-c6.jpg" alt="Slide 6 : abc la collection, « Toujours à la hauteur de ta motivation »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+</div>
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Idées, éditos et concept : moi · Réalisation : équipe créa de Who Why What</p>
+</div>
+</div>
+</div>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : Pharmactiv" class="fiche" data-f="2" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/pharma-cover.jpg" alt="Logo Pharmactiv" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: cover; background: transparent; display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 01 · Terrain</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">Pharmactiv</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">En agence · Who Why What</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Social media)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Un brief mensuel, des thèmes santé. À moi de trouver les sujets, les angles et les formats qui donnent envie de lire.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>Chaque mois, un brief avec des thèmes santé à transformer en contenus.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Pour chaque thème, choisir l’angle et le format qui le rendent utile et lisible, comme « La technique de l’oignon ».</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Les sujets, les angles, les formats et les textes, puis le brief à l’équipe créa.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Cadre</dt><dd style="margin: 0; text-align: right">Who Why What · alternance</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Dates</dt><dd style="margin: 0; text-align: right">Septembre 2025 – septembre 2026</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Ma part</dt><dd style="margin: 0; text-align: right">Sujets, angles, formats, textes et brief créa</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Design</dt><dd style="margin: 0; text-align: right">Équipe créa, dans la charte Pharmactiv</dd></div>
+
+</dl>
+
+
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="3" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : Atol →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/pharma-oignon.jpg" alt="Post « La technique de l’oignon contre le froid »" loading="lazy" style="width: 100%; aspect-ratio: 1206 / 1498; object-fit: cover; display: block">
+
+</div>
+
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 15px; opacity: .75">Carrousel « Prendre soin de sa peau en hiver », 5 slides</p>
+<div class="carou" aria-label="Carrousel « Prendre soin de sa peau en hiver », 5 slides" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+
+<img src="img/pharma-c1.jpg" alt="Slide 1 : « Prendre soin de sa peau en hiver »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/pharma-c2.jpg" alt="Slide 2 : « S’hydrater de l’intérieur »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/pharma-c3.jpg" alt="Slide 3 : « S’hydrater de l’extérieur »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/pharma-c4.jpg" alt="Slide 4 : « Prendre une douche rapide et à l’eau tiède »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+<img src="img/pharma-c5.jpg" alt="Slide 5 : « Contre-attaquer l’air sec du chauffage »" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+
+</div>
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Concept, format, textes et brief créa : moi · Design : équipe créa, dans la charte Pharmactiv</p>
+</div>
+</div>
+</div>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : Atol" class="fiche" data-f="3" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/atol-cover.jpg" alt="Couverture de la recommandation Atol, par Studio 203" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: cover; background: transparent; display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 02 · Stratégie</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">Atol</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">Challenge Atol × ESP</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Insight)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Des étudiants qui ne voient pas leurs débouchés, des opticiens qui ne voient pas la Gen Z. J’ai trouvé comment les faire se regarder.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>Comment Atol peut devenir le réflexe des futurs diplômés en optique, alors que les stéréotypes freinent les deux côtés.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Deux regards qui se cherchent sans se voir. D’où le concept : « Ce que vous cherchez est déjà là. »</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Avec Studio 203, une campagne marque employeur de 12 semaines : social ads, display, stickers lenticulaires, fiche de poste repensée.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Client</dt><dd style="margin: 0; text-align: right">Atol, réseau d’opticiens</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Cadre</dt><dd style="margin: 0; text-align: right">Challenge Atol × ESP, sur un vrai brief</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Date</dt><dd style="margin: 0; text-align: right">Mars 2026</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Équipe</dt><dd style="margin: 0; text-align: right">Studio 203</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Ma part</dt><dd style="margin: 0; text-align: right">Insight, concept, fil rouge</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Insight</dt><dd style="margin: 0; text-align: right">« Deux regards qui se cherchent sans se voir »</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Concept</dt><dd style="margin: 0; text-align: right">« Ce que vous cherchez est déjà là. »</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Dispositif</dt><dd style="margin: 0; text-align: right">Social ads, display, stickers lenticulaires, offre d’emploi réinventée</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Durée · budget</dt><dd style="margin: 0; text-align: right">12 semaines · 15 000 €</dd></div>
+
+</dl>
+
+<div style="border-top: 1px solid rgba(74,32,64,.22); padding-top: 18px; margin-top: 0; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 15px; opacity: .75">Résultat</p>
+<p style="margin: 0; font-weight: 500; font-size: 26px; line-height: 1.15; letter-spacing: -0.045em">Finaliste devant la direction d’Atol · Meilleure note de la promo (18/20) · Coup de cœur du jury</p>
+</div>
+
+
+
+<details class="detail" style="border-top: 1px solid rgba(74,32,64,.22); margin-top: 24px; padding-top: 12px">
+<summary style="cursor: pointer; font-size: 17px; font-weight: 500; padding: 6px 0">Le projet en détail</summary>
+<dl style="margin: 12px 0 0; display: flex; flex-direction: column; gap: 16px">
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Veille</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Un marché de l’optique stable qui stagne, des concurrents (Krys, Afflelou, Optic 2000) dotés de vraies campagnes de recrutement, et aucun concurrent coopératif.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Cibles</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Deux personas symétriques : Taïss, 19 ans, en BTS et en alternance chez un concurrent ; Mickaël, 47 ans, responsable d’un magasin Atol.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Objectifs</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Être top of mind auprès des étudiants de BTS Opticien-lunetier, faire de la candidature chez Atol un réflexe et réconcilier les opticiens avec la Gen Z.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Concept</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">« Ce que vous cherchez est déjà là. », signé « Atol vous apprend à regarder au bon endroit » : un fil rouge visuel, verbal et narratif.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Dispositif</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">1. Social ads : un film et des visuels « illusions d’optique ». 2. Display sur Acuité.fr et annonce sponsorisée sur Indeed. 3. Stickers lenticulaires dans les écoles, vers une landing page. 4. Une fiche de poste repensée comme un acte de marque.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Plan</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Trois phases (Attirer, Convaincre, Verrouiller), 104 établissements de BTS visés, 15 000 € dont 37 % pour les stickers lenticulaires, et des KPI prévisionnels fixés pour chaque phase.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Ma part</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">L’insight, le concept et le fil rouge narratif de la campagne.</dd></div>
+
+</dl>
+</details>
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="4" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : Spotify France →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/atol-ads.jpg" alt="Activation 1 · Social ads « Ce que vous cherchez est déjà là. »" loading="lazy" style="width: 100%; aspect-ratio: 1020 / 410; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/atol-stickers.jpg" alt="Activation 3 · Stickers lenticulaires dans les écoles : chaises, toilettes, portes" loading="lazy" style="width: 100%; aspect-ratio: 1134 / 1163; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/atol-offre.jpg" alt="Activation 4 · La fiche de poste repensée comme un acte de marque" loading="lazy" style="width: 100%; aspect-ratio: 1094 / 1546; object-fit: cover; display: block">
+
+</div>
+
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Travail d’équipe · Studio 203 · Ma part : insight, concept, fil rouge</p>
+</div>
+</div>
+</div>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : Spotify France" class="fiche" data-f="4" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/spotify-kv.jpg" alt="Key visual « Ce qu’on dit sans parler. » : une bulle de message sans mots, remplie d’une onde sonore" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: cover; background: transparent; display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 02 · Stratégie</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">Spotify France</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">Fête de la Musique</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Planning)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">La Fête de la Musique, c’est le temps fort où toutes les marques parlent de musique. J’ai choisi de parler de ce qu’elle permet de dire.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>La Fête de la Musique est saturée par les marques : une campagne sur la musique serait interchangeable.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Parler de ce que la musique permet de dire quand les mots ne suffisent plus, et des utilisateurs plutôt que de Spotify.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Un territoire, une architecture de canaux et un planning éditorial du 7 au 21 juin, chaque publication reliée à un KPI.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Cadre</dt><dd style="margin: 0; text-align: right">Exercice indépendant, réalisé pour une candidature chez We Are Social</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Date</dt><dd style="margin: 0; text-align: right">Mai 2026</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Brief</dt><dd style="margin: 0; text-align: right">Fictif</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Concept</dt><dd style="margin: 0; text-align: right">« Ce qu’on dit sans parler. »</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">KPI</dt><dd style="margin: 0; text-align: right">Objectifs hypothétiques, posés pour l’exercice</dd></div>
+
+</dl>
+
+
+<p style="margin: 20px 0 0; font-size: 14px; line-height: 1.5; opacity: .85">Concept non officiel · Visuels : générés par IA, direction artistique : moi</p>
+
+
+<details class="detail" style="border-top: 1px solid rgba(74,32,64,.22); margin-top: 24px; padding-top: 12px">
+<summary style="cursor: pointer; font-size: 17px; font-weight: 500; padding: 6px 0">Le projet en détail</summary>
+<dl style="margin: 12px 0 0; display: flex; flex-direction: column; gap: 16px">
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Observations</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">On envoie un morceau plutôt qu’un message, on donne à ses playlists des titres qui racontent un état d’esprit, on partage des captures Spotify comme des fragments de conversation. Insight : la musique est devenue une manière de communiquer.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Territoire</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">« Ce qu’on dit sans parler. »</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Architecture</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Owned (l’application Spotify), shared (Instagram, TikTok, X), earned (UGC, #SansLesMotsSpotify), live (Fête de la Musique, 21 juin), chacun avec son rôle.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Planning</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Quiz interactif, carrousels, vidéo TikTok, question ouverte sur X, carrousel UGC, activation live.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Mesure</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Chaque publication reliée à un KPI (participation, saves, commentaires et partages, réponses, contributions) et à la raison de ce choix.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Cadre</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Un brief imaginé par moi, traité comme si j’étais déjà au pôle Conseil de We Are Social.</dd></div>
+
+</dl>
+</details>
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="5" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : MNT · Newsletter LinkedIn →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/spotify-d1.jpg" alt="Déclinaison : « Le son qu’on envoie quand on n’a pas les mots. »" loading="lazy" style="width: 100%; aspect-ratio: 1790 / 2240; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 1; width: 100%">
+<img src="img/spotify-d2.jpg" alt="Déclinaison : « Pour toi. Un titre. Zéro message. »" loading="lazy" style="width: 100%; aspect-ratio: 1790 / 2240; object-fit: cover; display: block">
+
+</div>
+
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Concept non officiel · Spotify n’a pas commandé ce travail</p>
+</div>
+</div>
+</div>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : MNT · Newsletter LinkedIn" class="fiche" data-f="5" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/mnt-cover.jpg" alt="Logo MNT" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: cover; background: transparent; display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 02 · Stratégie</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">MNT</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">Newsletter LinkedIn</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Éditorial)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Une mutuelle veut parler aux agents territoriaux sur LinkedIn. J’ai cherché ce qui les concerne vraiment, puis je l’ai écrit.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>Une mutuelle veut parler aux agents territoriaux sur LinkedIn.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Partir d’une veille sur le monde territorial pour trouver ce qui les concerne vraiment.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Un benchmark, des propositions de sujets, puis 5 éditions mensuelles rédigées.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Cadre</dt><dd style="margin: 0; text-align: right">Pendant mon alternance chez Who Why What (2025–2026)</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Méthode</dt><dd style="margin: 0; text-align: right">Veille → sujets → rédaction → 5 éditions</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Ma part</dt><dd style="margin: 0; text-align: right">Propositions de sujets, puis rédaction</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Volume</dt><dd style="margin: 0; text-align: right">5 éditions mensuelles écrites</dd></div>
+
+</dl>
+
+
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="6" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : Kaaris × Air Jordan 11 →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Rédaction : moi · La newsletter n’est plus en ligne</p>
+</div>
+</div>
+</div>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : Kaaris × Air Jordan 11" class="fiche" data-f="6" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/kaaris-cover.jpg" alt="Couverture de la reco « Or Noir »" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: contain; background: #010101; display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 03 · Créatif</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">Kaaris × AJ11</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">« Or Noir »</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Culture)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">Une punchline de 2013, une paire noire vernie, un drop sans restock.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>Postuler chez A&amp;R Studios, au poste d’assistante stratégie créative, autrement qu’avec une lettre.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Une punchline du titre « 2 et demi » (album Or Noir, 2013) devient l’insight d’une collaboration Kaaris × Jordan Brand.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Une reco de 10 slides : le produit, la direction artistique, trois activations et une fausse newsletter interne de l’agence.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Pour</dt><dd style="margin: 0; text-align: right">A&amp;R Studios, à la place d’une lettre de motivation</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Date</dt><dd style="margin: 0; text-align: right">Juin 2026</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Équipe</dt><dd style="margin: 0; text-align: right">Seule</dd></div>
+
+</dl>
+
+<div style="border-top: 1px solid rgba(74,32,64,.22); padding-top: 18px; margin-top: 0; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 15px; opacity: .75">Résultat</p>
+<p style="margin: 0; font-weight: 500; font-size: 26px; line-height: 1.15; letter-spacing: -0.045em">Un message de l’agence, un entretien de 30 minutes avec le directeur, une piste en freelance</p>
+</div>
+
+
+
+<details class="detail" style="border-top: 1px solid rgba(74,32,64,.22); margin-top: 24px; padding-top: 12px">
+<summary style="cursor: pointer; font-size: 17px; font-weight: 500; padding: 6px 0">Le projet en détail</summary>
+<dl style="margin: 12px 0 0; display: flex; flex-direction: column; gap: 16px">
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Produit</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Une AJ11 entièrement noire en cuir verni, Jumpman or, « 93 » dans la languette. Édition limitée, sans restock.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Activations</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">1. Un drop annoncé 48 h avant, sur SNKRS et dans un point de vente à Paris. 2. Trois visuels shootés à Sevran, sans typo ni slogan, publiés en même temps chez Kaaris et Jordan Brand France. 3. Une vidéo de 2 minutes filmée par Kaaris à Sevran, publiée la veille du drop.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Parti pris</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">La retenue : « Moins on en fait. Plus c’est fort. »</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Format</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">La reco reprend les missions du poste : veille, idéation, reco créative et newsletter, présentée comme une projection.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Suite</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Un message privé de l’agence, un entretien de 30 minutes avec le directeur et des félicitations pour l’audace et le concept. Le poste était déjà pourvu ; une piste en freelance a été évoquée.</dd></div>
+
+</dl>
+</details>
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="7" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : Contre-Feu →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/kaaris-p4.jpg" alt="L’insight : la punchline de « 2 et demi »" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/kaaris-p6.jpg" alt="La paire et la direction artistique" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/kaaris-p7.jpg" alt="Les trois activations : « Moins on en fait. Plus c’est fort. »" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/kaaris-p8.jpg" alt="La fausse newsletter interne d’A&amp;R Studios" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Stratégie, textes et mise en page : moi · Concept non officiel : ni Kaaris ni Nike n’ont commandé ce travail</p>
+</div>
+</div>
+</div>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : Contre-Feu" class="fiche" data-f="7" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/cf-cover.jpg" alt="Couverture « L’industrie du tabac est de ton côté. »" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: contain; background: rgb(1,20,60); display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 03 · Créatif</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">Contre-Feu</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">Pour Buzzman</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Analyse de discours)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">J’ai étudié comment l’industrie du tabac a séduit pendant 70 ans. Puis j’ai retourné ses armes contre la puff.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>Comment parler de la puff aux jeunes sans les perdre ?</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Décoder comment l’industrie du tabac a séduit, puis retourner ses armes au service de la prévention.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Des affiches lenticulaires devant les lycées, les collèges et les bureaux de tabac.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Pour</dt><dd style="margin: 0; text-align: right">Buzzman, à la place d’une lettre de motivation</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Date</dt><dd style="margin: 0; text-align: right">Juillet 2026</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Inspiration</dt><dd style="margin: 0; text-align: right">La campagne lenticulaire de la fondation ANAR</dd></div>
+
+</dl>
+
+
+<p style="margin: 20px 0 0; font-size: 14px; line-height: 1.5; opacity: .85">Concept non officiel · Visuels des activations : générés par IA, direction artistique : moi</p>
+
+
+<details class="detail" style="border-top: 1px solid rgba(74,32,64,.22); margin-top: 24px; padding-top: 12px">
+<summary style="cursor: pointer; font-size: 17px; font-weight: 500; padding: 6px 0">Le projet en détail</summary>
+<dl style="margin: 12px 0 0; display: flex; flex-direction: column; gap: 16px">
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Analyse</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Trois mécanismes tirés des publicités historiques du tabac : la liberté, la fausse science, la minceur.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Constat</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">« Vape is the new tabac » : un produit coloré et sucré. Les campagnes de Contre-Feu parlent à tout le monde, avec un langage militant, alors que la cible est sur TikTok.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Dispositif</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">De face, un jeune avec une puff ; en passant devant, ses poumons abîmés. Inspiré de la campagne lenticulaire de la fondation ANAR.</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Déclinaisons</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">« Watermelon Ice. Mango Ice. » devient « Cancer du poumon. 10 ans de puff. » ; même principe avec « Strawberry Ice. » (2 ans) et « Blue Razz Ice. » (5 ans).</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Signature</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">« T’as vu ses poumons. Le reste est sur @contrefeu_ong »</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Cadre</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Une candidature au poste de social media manager chez Buzzman : j’ai étudié les clients de l’agence et retenu Contre-Feu, son ton, ses formats et sa cible.</dd></div>
+
+</dl>
+</details>
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="8" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : Yard · Be There N°01 →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/cf-p6.jpg" alt="« Vape is the new tabac. »" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/cf-p7.jpg" alt="Le concept : le constat et la proposition" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/cf-p8.jpg" alt="L’activation : de face, une puff ; en passant, ses poumons" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/cf-p9.jpg" alt="Les déclinaisons : 2 ans et 5 ans de puff" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+<div style="grid-column: span 2; width: 100%">
+<img src="img/cf-p10.jpg" alt="L’impact et les emplacements" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 15px; opacity: .75">L’analyse : trois mécanismes de la pub tabac</p>
+<div class="carou" aria-label="L’analyse : trois mécanismes de la pub tabac" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px">
+
+<img src="img/cf-p3.jpg" alt="01 · La liberté" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+<img src="img/cf-p4.jpg" alt="02 · La fausse science" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+<img src="img/cf-p5.jpg" alt="03 · La minceur" loading="lazy" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+
+</div>
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Analyse, concept, textes et direction artistique : moi · Concept non officiel</p>
+</div>
+</div>
+</div>
+
+<div role="dialog" aria-modal="true" aria-label="Fiche produit : Yard · Be There N°01" class="fiche" data-f="8" hidden style="position: fixed; inset: 0; z-index: 20; background-color: #9CAF88; overflow-y: auto; font-family: Inter, sans-serif; letter-spacing: -0.015em">
+<button class="close-f" aria-label="Fermer la fiche et revenir au portant" style="position: fixed; top: 24px; right: 24px; z-index: 21; width: 64px; height: 64px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-size: 30px; line-height: 1; cursor: pointer">×</button>
+
+<div class="fiche-grid" style="padding: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: start">
+<div class="fiche-hero" style="grid-column: 2; grid-row: 1; width: 100%">
+<img src="img/yard-p1.jpg" alt="Couverture du magazine « Be There » N°01" style="width: 100%; height: calc(100vh - 48px); min-height: 560px; object-fit: cover; background: transparent; display: block">
+
+</div>
+<article class="fiche-card" style="grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 24px; background: #F2EEE6; padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 0; min-height: calc(100vh - 48px); box-sizing: border-box">
+<p style="margin: 0 0 18px; font-size: 15px; opacity: .75">Rayon 03 · Créatif</p>
+<h2 style="margin: 0; font-family: Inter, sans-serif; font-weight: 500; font-size: clamp(56px, 6.4vw, 104px); line-height: .9; letter-spacing: -0.065em">Yard</h2>
+<p style="margin: 10px 0 0; font-weight: 500; font-size: clamp(28px, 3vw, 44px); line-height: 1; letter-spacing: -0.05em">« Be There » N°01</p>
+<div style="height: clamp(48px, 10vh, 120px)"></div>
+<p style="margin: 0 0 10px; font-size: 24px; letter-spacing: -0.04em">(Brand content)</p>
+<p style="margin: 0; font-size: 22px; line-height: 1.35; letter-spacing: -0.035em; max-width: 30ch">« Ça fait plusieurs années que j’essaie de rejoindre Yard. » Alors je leur ai écrit un magazine.</p>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0">
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Le problème.</span><span>« Ça fait plusieurs années que j’essaie de rejoindre Yard. » Comment se faire remarquer d’un média qui reçoit tout ?</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Mon idée.</span><span>Leur écrire un magazine dans leur propre langage, sur ce qui se transmet quand personne ne regarde.</span></li>
+
+<li style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 17px; line-height: 1.45"><span style="opacity: .75">Ce que j’ai fait.</span><span>Le N°01 de « Be There » : ligne éditoriale, édito, articles et direction artistique.</span></li>
+
+</ol>
+<dl style="margin: 32px 0 0; display: flex; flex-direction: column">
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Cadre</dt><dd style="margin: 0; text-align: right">Candidature spontanée</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Date</dt><dd style="margin: 0; text-align: right">Printemps 2026</dd></div>
+
+<div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid rgba(74,32,64,.22); font-size: 16px; line-height: 1.45"><dt style="opacity: .75">Format</dt><dd style="margin: 0; text-align: right">Un magazine, numéro 01</dd></div>
+
+</dl>
+
+<div style="border-top: 1px solid rgba(74,32,64,.22); padding-top: 18px; margin-top: 0; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 15px; opacity: .75">Résultat</p>
+<p style="margin: 0; font-weight: 500; font-size: 26px; line-height: 1.15; letter-spacing: -0.045em">Un message d’un cofondateur, puis un entretien</p>
+</div>
+
+
+
+<details class="detail" style="border-top: 1px solid rgba(74,32,64,.22); margin-top: 24px; padding-top: 12px">
+<summary style="cursor: pointer; font-size: 17px; font-weight: 500; padding: 6px 0">Le projet en détail</summary>
+<dl style="margin: 12px 0 0; display: flex; flex-direction: column; gap: 16px">
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Ligne éditoriale</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Transmission, mémoire collective, culture populaire. Sous-titre : « Ce qui se transmet quand personne ne regarde ».</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Sommaire</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">« Le mec au Lacoste bleu ciel » ; « Pourquoi on reste », un édito adressé à Yard ; « La basket n’est pas une basket » ; « On apprend en regardant » ; « Une fête de quartier peut être une archive » ; « Et maintenant ? »</dd></div>
+
+<div><dt style="font-size: 15px; opacity: .75; margin-bottom: 3px">Direction artistique</dt><dd style="margin: 0; font-size: 17px; line-height: 1.55">Jaune et gris, typographie condensée, collages.</dd></div>
+
+</dl>
+</details>
+
+<div style="flex: 1; min-height: 40px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<a href="#caisse" class="close-f" style="display: block; text-align: center; padding: 20px; background: #4A2040; color: #F2EEE6; text-decoration: none; font-size: 17px; font-weight: 500; letter-spacing: -0.03em">Me contacter</a>
+<button data-open="0" style="padding: 20px; border: none; border-radius: 0; background: #2B1226; color: #F2EEE6; font-family: Inter, sans-serif; font-size: 17px; font-weight: 500; letter-spacing: -0.03em; cursor: pointer">Projet suivant : La Boîte Collector →</button>
+</div>
+</article>
+<div class="fiche-more" style="grid-column: 2; grid-row: 2; display: flex; flex-direction: column; gap: 24px">
+<div class="vis" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+
+</div>
+
+<p style="margin: 0; font-size: 14px; line-height: 1.5; opacity: .8">Textes, ligne éditoriale et mise en page : moi · Concept non officiel</p>
+</div>
+</div>
+</div>
+
+
+</div>
+<script>{const R=document.querySelector('.rack');if(R){const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){R.classList.add('gin');io.disconnect();setTimeout(()=>W.forEach((w,i)=>w.v+=(i%2?-1.6:1.6)),420)}},{threshold:.25});io.observe(R);
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;const W=[...R.querySelectorAll('.gsw')].map(el=>({el,a:0,v:0}));let ly=scrollY,sv=0,lt=performance.now();
+R.querySelectorAll('.hang').forEach((h,i)=>{h.addEventListener('mouseenter',()=>{W[i]&&(W[i].v+=1.2);R.querySelectorAll('.hang').forEach((o,j)=>{if(j!==i&&j<3)o.style.translate=(j<i?-30:30)+'px 0'})});h.addEventListener('mouseleave',()=>R.querySelectorAll('.hang').forEach(o=>o.style.translate=''))});
+const tick=t=>{const dt=Math.min(3,(t-lt)/16.667);lt=t;const d=scrollY-ly;ly=scrollY;sv=sv*0.8+d*0.2;if(!rm){const tg=Math.max(-4,Math.min(4,-sv*0.05));W.forEach(w=>{w.v+=(tg-w.a)*0.05*dt;w.v*=Math.pow(0.88,dt);w.a+=w.v*dt;w.a=Math.max(-7,Math.min(7,w.a));w.el.style.rotate=w.a.toFixed(2)+'deg'})}requestAnimationFrame(tick)};requestAnimationFrame(tick)}}</script><script>addEventListener('load',()=>setTimeout(()=>{document.querySelectorAll('.fiche img').forEach(i=>{i.loading='eager';const x=new Image();x.src=i.currentSrc||i.src})},800))</script><style>@keyframes cvin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}.cover-name,.cover-txt,.cover-bar,.cover-skip{transition:opacity .25s linear}.cover-name>*,.cover-txt>*{}.cin1{animation:cvin 1s cubic-bezier(.2,.8,.2,1) .2s backwards}.cin2{animation:cvin 1s cubic-bezier(.2,.8,.2,1) .9s backwards}.cin3{animation:cvin 1s cubic-bezier(.2,.8,.2,1) 1.6s backwards}@media (prefers-reduced-motion:reduce){.cin1,.cin2,.cin3{animation:none}}</style><script>{const im=document.querySelector('.cover-photo'),w=document.querySelector('.cover-wrap');if(im&&w){const N=60,F=[];for(let i=0;i<N;i++){const x=new Image();x.src='img/frames3/'+String(i).padStart(3,'0')+'.jpg';F.push(x)}
+const C=(v,a,b)=>Math.max(0,Math.min(1,(v-a)/(b-a)));const txt=[...document.querySelectorAll('.cover-name,.cover-txt,.cover-skip')],vl=document.querySelector('.cover-veil'),ring=document.querySelector('.cv-ring'),ws=[...document.querySelectorAll('.cv-w')];let last=-1;
+const up=()=>{const span=Math.max(1,w.offsetHeight-innerHeight);const p=C(scrollY-w.offsetTop,0,span);
+const pv=C(p,0,0.24);const k=Math.round(pv*(N-1));if(k!==last){last=k;im.src=F[k].src}
+im.style.transformOrigin='50% 0';const z0=innerWidth<=760?1.12:1.75;im.style.transform='scale('+(z0-(z0-1)*pv).toFixed(3)+')';
+const tf=C(p,0.15,0.21);txt.forEach(e=>{e.style.opacity=(1-tf).toFixed(3);e.style.pointerEvents=tf>0.9?'none':''});
+const pb=C(p,0.28,0.4);im.style.filter=pb>0?'blur('+(pb*26).toFixed(1)+'px)':'';if(vl)vl.style.opacity=(pb*0.82).toFixed(3);
+if(ring){ring.style.opacity=C(p,0.36,0.46).toFixed(3);const g=C(p,0.44,0.95);ring.style.transform='scale('+(1+g*0.6).toFixed(3)+')'}
+ws.forEach((e,i)=>{const q=C(p,0.46+i*0.075,0.53+i*0.075);e.style.opacity=q.toFixed(3);e.style.transform='translateY('+((1-q)*40).toFixed(1)+'px)';e.style.filter=q<1?'blur('+((1-q)*12).toFixed(1)+'px)':''});
+};addEventListener('scroll',()=>requestAnimationFrame(up),{passive:true});addEventListener('resize',up);up()}}</script><style>.if-open,.if-closed{display:contents}.closed .if-open{display:none}body:not(.closed) .if-closed{display:none}[hidden]{display:none!important}body:not(.closed) #bagbtn{display:none!important}</style>
+<script>{
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+const I={'01':['01 · Terrain','Le travail exécuté pour de vrais clients, en agence et en boutique.'],'02':['02 · Stratégie','Comprendre un problème, trouver l’insight, construire la réponse.'],'03':['03 · Créatif','Des concepts nés de la culture, envoyés à la place d’une lettre de motivation.']};
+const O=['01','02','03'];let cur='01';
+const pick=k=>{cur=k;$$('button[data-pick]').forEach(b=>{const s=b.dataset.pick===k;b.setAttribute('aria-pressed',s);b.style.transform='scale('+(s?1.12:.9)+')';b.style.opacity=s?1:.75});$('#pickhint').hidden=true;$('#pickwrap').hidden=false;const z=$('#rayon-cards');z.classList.remove('zoomin');void z.offsetWidth;z.classList.add('zoomin');setTimeout(()=>z.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),120);$$('article[data-r]').forEach(a=>a.hidden=a.dataset.r!==k);$('#rt').textContent=I[k][0];$('#ri').textContent=I[k][1]};
+$$('[data-pick]').forEach(b=>b.addEventListener('click',e=>{if(b.tagName==='A')e.preventDefault(),$('#portant').scrollIntoView();pick(b.dataset.pick)}));
+const PW=$('#pickwrap');let seen=false;const unpick=()=>{if(PW.hidden)return;const r=PW.getBoundingClientRect();const above=r.bottom<0;const h=PW.offsetHeight;PW.hidden=true;$('#pickhint').hidden=false;seen=false;cur=null;$$('button[data-pick]').forEach(b=>{b.setAttribute('aria-pressed','false');b.style.transform='';b.style.opacity=''});if(above)scrollBy(0,-h)};
+new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)seen=true;else if(seen&&!document.querySelector('.fiche:not([hidden])'))unpick()})},{threshold:0}).observe(PW);
+const RS=$('#reserve'),SB=$('#shoesbtn');let rseen=false;const rclose=()=>{if(!RS||RS.hidden)return;const r=RS.getBoundingClientRect();const above=r.bottom<0;const h=RS.offsetHeight+64;RS.hidden=true;rseen=false;SB.setAttribute('aria-expanded','false');SB.style.transform='';if(above)scrollBy(0,-h)};
+if(SB&&RS){SB.addEventListener('click',()=>{if(!RS.hidden){rclose();return}unpick();RS.hidden=false;SB.setAttribute('aria-expanded','true');SB.style.transform='scale(1.08)';const z=RS;z.classList.remove('zoomin');void z.offsetWidth;z.classList.add('zoomin');setTimeout(()=>RS.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'}),120)});
+new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)rseen=true;else if(rseen&&!document.querySelector('.vfiche:not([hidden])'))rclose()})},{threshold:0}).observe(RS);
+$$('button[data-pick]').forEach(b=>b.addEventListener('click',()=>rclose()))}
+
+let lst=false;$('#listbtn').addEventListener('click',e=>{lst=!lst;$('#rack').hidden=lst;$('#listv').hidden=!lst;e.target.textContent=lst?'Revenir au portant':'Voir en liste';e.target.setAttribute('aria-pressed',lst)});
+const open=i=>{$$('.fiche').forEach(f=>f.hidden=f.dataset.f!==String(i));const f=$('.fiche[data-f="'+i+'"]');f.scrollTop=0;document.documentElement.style.overflow='hidden';f.querySelector('button').focus()};
+const close=()=>{$$('.fiche').forEach(f=>f.hidden=true);document.documentElement.style.overflow=''};
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();open(o.dataset.open)}if(e.target.closest('.close-f'))close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const B=document.body,b=$('#bagbtn'),set=o=>{B.classList.toggle('closed',!o);b.setAttribute('aria-expanded',o);$('.t-title').textContent=o?'Tout est tombé.':'Et dans mon sac ?';if(o)requestAnimationFrame(fit)};
+const F=$('.flat'),fit=()=>{if(!F)return;let P=F.parentElement;while(P&&getComputedStyle(P).display==='contents')P=P.parentElement;const w=P.clientWidth;const S=$('#sac');F.style.transform='';F.style.margin='0';const head=F.getBoundingClientRect().top-S.getBoundingClientRect().top;const R=F.nextElementSibling;const rh=R?R.offsetHeight+24:0;const s=innerWidth<900?Math.min(1,w/1440):Math.max(.45,Math.min(1,w/1440,(innerHeight-head-rh-24)/880));F.style.transformOrigin='0 0';F.style.transform='scale('+s+')';F.style.marginLeft=Math.max(0,(w-1440*s)/2)+'px';F.style.marginBottom=(880*s-880)+'px';F.style.marginRight=(1440*s-1440)+'px'};addEventListener('resize',fit);
+if(F)F.addEventListener('click',e=>{const o=e.target.closest('.flat>.obj');if(!o)return;const z=parseFloat(F.style.zoom)||1,w=o.offsetWidth,h=o.offsetHeight;const k=Math.min(1.7,(innerHeight-170)/h,(innerWidth-80)/w);const m=document.createElement('div');m.id='objmodal';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');const c=o.cloneNode(true);c.style.width=w+'px';c.style.margin='0';c.style.maxWidth='none';c.style.position='absolute';c.style.left='0';c.style.top='0';c.style.transformOrigin='0 0';c.style.setProperty('transform','scale('+k+')','important');const wr=document.createElement('div');wr.style.cssText='position:relative;width:'+(w*k)+'px;height:'+(h*k)+'px';wr.appendChild(c);m.appendChild(wr);document.body.appendChild(m);const x=()=>{m.remove();removeEventListener('keydown',kx)},kx=ev=>{if(ev.key==='Escape')x()};m.addEventListener('click',x);addEventListener('keydown',kx)});
+const VF=[...document.querySelectorAll('.vfiche')];const vclose=()=>{VF.forEach(f=>{f.hidden=true;const v=f.querySelector('video');if(v)v.pause()});document.documentElement.style.overflow=''};const vopen=i=>{vclose();const f=VF[i];if(!f)return;f.hidden=false;f.scrollTop=0;document.documentElement.style.overflow='hidden';const v=f.querySelector('video');if(v){v.preload='auto';v.play().catch(()=>{})}f.querySelector('.close-v').focus()};document.querySelectorAll('[data-reel]').forEach(el=>{const k=el.dataset.reel;const on=v=>document.querySelectorAll('.box-hot[data-reel="'+k+'"],.reel-item[data-reel="'+k+'"]').forEach(x=>x.classList.toggle('lit',v));el.addEventListener('mouseenter',()=>on(true));el.addEventListener('mouseleave',()=>on(false))});
+document.addEventListener('click',e=>{const r=e.target.closest('[data-reel]');if(r){e.preventDefault();vopen(+r.dataset.reel)}if(e.target.closest('.close-v'))vclose()});addEventListener('keydown',e=>{if(e.key==='Escape')vclose()});
+const RB=$('.rack-bag');const RL=$('.rack-me a');if(RL&&RB)RL.addEventListener('click',e=>{e.preventDefault();RB.click()});if(RB)RB.addEventListener('click',()=>{if(RB.classList.contains('falling'))return;RB.classList.add('falling');setTimeout(()=>{set(true);requestAnimationFrame(()=>{const y=$('#sac').getBoundingClientRect().top+scrollY;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});setTimeout(()=>RB.classList.remove('falling'),900)},500)});
+b.addEventListener('click',()=>set(true));$('#closebtn').addEventListener('click',()=>set(false));
+
+}</script></body></html>
