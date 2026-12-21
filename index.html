@@ -59,14 +59,22 @@ button:focus-visible,a:focus-visible{outline:3px solid #7FCDC8;outline-offset:3p
 .obj>div{border-right:none!important}
 .obj ol li{grid-template-columns:1fr!important;gap:2px!important}
 .topnav a:not(:last-child){display:none}
-#portant{padding:28px 20px 24px!important;min-height:calc(100svh - 104px);justify-content:space-evenly;box-sizing:border-box}
+#portant{padding:28px 20px 24px!important;min-height:calc(100vh - 100px);min-height:calc(100dvh - 100px);justify-content:space-evenly;box-sizing:border-box}
 .rack{grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.2fr)!important;gap:4px!important}
 .rack-me{grid-column:auto;max-width:none;margin:0}.rack .hang{padding:0 2%!important}.rack-me .hand-cta{font-size:10px!important}
 .rack .hang strong{font-size:14px!important}.rack .gimg{margin-top:-12px!important}.rack .gtag{top:14px!important;width:34px!important;height:18px!important;font-size:9px!important}.rack .hang span span{font-size:9px!important}
 .strip{grid-auto-columns:82%!important}
 }
 @keyframes cvspin{to{transform:rotate(360deg)}}.cv-spin{animation:cvspin 32s linear infinite}@media (prefers-reduced-motion:reduce){.cv-spin{animation:none}}</style>
-<style>@media (max-width:760px){#portant>div:first-child{flex-wrap:nowrap!important;align-items:flex-end!important}#portant h2{font-size:34px!important}#portant>div:first-child>button{font-size:11px!important;padding:7px 12px!important;flex-shrink:0;white-space:nowrap}.rack{grid-template-columns:repeat(6,minmax(0,1fr))!important;column-gap:6px!important;row-gap:22px!important}.rack>.hang:not(.shoes-hang){grid-column:span 2!important}.rack>.shoes-hang{grid-column:1 / span 3!important;grid-row:2!important}.rack>.rack-me{grid-column:4 / span 3!important;grid-row:2!important}.rack .shoes-hang .gstand{max-width:130px;margin:0 auto}.rack .rack-bag{width:58%!important;margin-top:0!important}.rack .hang strong{font-size:17px!important}.rack .hang span span{font-size:11px!important}.rack-me .hand-cta{font-size:11px!important}.rack .gtag{top:18px!important;width:40px!important;height:21px!important;font-size:10px!important}.pick-hint{font-size:15px!important}}</style>
+<style>@media (max-width:760px){#portant>div:first-child{flex-wrap:nowrap!important;align-items:flex-end!important}#portant h2{font-size:34px!important}#portant>div:first-child>button{font-size:11px!important;padding:7px 12px!important;flex-shrink:0;white-space:nowrap}
+#portant div:has(>.rail){overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;margin:0 -20px;padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#portant div:has(>.rail)::-webkit-scrollbar{display:none}
+#portant .rail{width:calc(170vw + 32px)}
+#portant .rack{width:calc(170vw + 32px);grid-template-columns:repeat(5,34vw)!important;column-gap:8px!important}
+#portant .rack>.hang,#portant .rack>.hang:not(.shoes-hang),#portant .rack>.rack-me{grid-column:auto!important;grid-row:auto!important;scroll-snap-align:start}
+#portant .rack .shoes-hang .gstand{max-width:none!important}#portant .rack .rack-bag{width:80%!important;margin-top:0!important}
+.rack .hang strong{font-size:17px!important}.rack .hang span span{font-size:11px!important}.rack-me .hand-cta{font-size:11px!important}.rack .gtag{top:18px!important;width:40px!important;height:21px!important;font-size:10px!important}
+.pick-hint{font-size:15px!important}.pick-hint::after{content:" · Glissez →"}}</style>
 </head><body class="closed">
 <div style="min-height: 100vh; background: #9CAF88; color: #4A2040; font-family: Inter, sans-serif; overflow-x: clip">
 
@@ -1423,4 +1431,4 @@ document.addEventListener('click',e=>{const r=e.target.closest('[data-reel]');if
 const RB=$('.rack-bag');const RL=$('.rack-me a');if(RL&&RB)RL.addEventListener('click',e=>{e.preventDefault();RB.click()});if(RB)RB.addEventListener('click',()=>{if(RB.classList.contains('falling'))return;RB.classList.add('falling');setTimeout(()=>{set(true);requestAnimationFrame(()=>{const y=$('#sac').getBoundingClientRect().top+scrollY;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});setTimeout(()=>RB.classList.remove('falling'),900)},500)});
 b.addEventListener('click',()=>set(true));$('#closebtn').addEventListener('click',()=>set(false));
 
-}</script><script>try{history.scrollRestoration='manual'}catch(e){}if(location.hash){history.replaceState(null,'',location.pathname+location.search)}scrollTo(0,0);addEventListener('load',()=>scrollTo(0,0));document.addEventListener('click',e=>{const a=e.target.closest('.cover-bar a,.cover-skip');if(!a)return;const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'smooth'})})</script></body></html>
+}</script><script>try{history.scrollRestoration='manual'}catch(e){}if(location.hash){history.replaceState(null,'',location.pathname+location.search)}scrollTo(0,0);addEventListener('load',()=>scrollTo(0,0));(()=>{const z=()=>{const r=document.querySelector('#portant .rail');if(r&&matchMedia('(max-width:760px)').matches)r.parentElement.scrollLeft=0};addEventListener('load',()=>{z();setTimeout(z,800);setTimeout(z,2500)});let done=0;const P=document.getElementById('portant');if(P&&'IntersectionObserver' in window)new IntersectionObserver(es=>{if(!done&&es[0].isIntersecting){done=1;z();setTimeout(z,600)}}).observe(P)})();document.addEventListener('click',e=>{const a=e.target.closest('.cover-bar a,.cover-skip');if(!a)return;const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'smooth'})})</script></body></html>
